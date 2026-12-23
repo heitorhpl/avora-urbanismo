@@ -1,0 +1,1255 @@
+{
+ "version": 1,
+ "updatedAt": null,
+ "text": {
+  "top-1": "A Ávora",
+  "top-2": "Serviços",
+  "top-3": "Placemaking",
+  "top-4": "Projetos",
+  "top-5": "Mapa",
+  "top-6": "Sócios",
+  "top-7": "Fale com a Ávora",
+  "inicio-1": "Lugares para <em>amar viver.</em>",
+  "inicio-2": "Urbanismo avançado para empreendimentos horizontais: conceito, projeto e aprovação pensados juntos, do primeiro estudo ao registro.",
+  "inicio-3": "Ver projetos",
+  "inicio-4": "Conversar sobre uma área",
+  "ideia-1": "Somos a renovação",
+  "ideia-2": "Urbanismo criativo, placemaking e paisagismo <em>estratégico.</em>",
+  "ideia-3": "A Ávora concebe empreendimentos horizontais com eficiência mercadológica, conceitual e técnica, de forma integrada. O produto nasce viável e desejável ao mesmo tempo: o conceito já considera a aprovação, e o projeto técnico já considera a venda.",
+  "ideia-4": "Pioneirismo",
+  "ideia-5": "Inovação",
+  "ideia-6": "Experiência",
+  "ideia-7": "Resultados",
+  "ideia-8": "Lugares públicos",
+  "ideia-9": "Praças, parques e espaços de convivência desenhados para o uso real das pessoas.",
+  "ideia-10": "Destinos turísticos",
+  "ideia-11": "Identidade e experiência que transformam território em destino.",
+  "ideia-12": "Produtos imobiliários",
+  "ideia-13": "Bairros, loteamentos e condomínios pensados para vender melhor e viver melhor.",
+  "uniao-1": "A união",
+  "uniao-2": "Duas visões, <em>um só projeto.</em>",
+  "uniao-3": "A visão mercadológica e criativa encontra a visão técnica. Quem desenha o conceito senta à mesa com quem aprova o projeto, desde o primeiro dia. O resultado é um empreendimento com identidade, eficiência de parcelamento e segurança legal.",
+  "uniao-4": "Visão mercadológica e criativa",
+  "uniao-5": "Heitor Lima",
+  "uniao-6": "Visão técnica dos empreendimentos",
+  "uniao-7": "Thaíssa Finotti",
+  "servicos-1": "Serviços",
+  "servicos-2": "Do território vazio <em>ao lugar registrado.</em>",
+  "servicos-3": "Atuamos nas três frentes de um empreendimento horizontal. Podem ser contratadas juntas ou em módulos, de acordo com a etapa do seu projeto.",
+  "servicos-4": "Também fazemos",
+  "servicos-5": "Desmembramento de área rural",
+  "servicos-6": "Memorial descritivo gleba a gleba",
+  "servicos-7": "Análise de enquadramento legal",
+  "servicos-8": "Coordenação de projetos complementares",
+  "servicos-9": "Diretrizes de ocupação dos lotes",
+  "servicos-10": "Portal e identidade de acesso",
+  "servicos-11": "Programa de uso comum com estruturas móveis",
+  "metodo-1": "Como trabalhamos",
+  "metodo-2": "Um processo integrado, <em>do conceito ao registro.</em>",
+  "metodo-3": "i",
+  "metodo-4": "Concepção",
+  "metodo-5": "Descobrir a vocação da área, o conceito e a experiência que vão tornar o produto desejado.",
+  "metodo-6": "Lidera: Heitor Lima",
+  "metodo-7": "ii",
+  "metodo-8": "Desenvolvimento",
+  "metodo-9": "Transformar o conceito em projeto: masterplan, urbanismo, paisagismo e equipamentos.",
+  "metodo-10": "Lideram: Heitor Lima e Thaíssa Finotti",
+  "metodo-11": "iii",
+  "metodo-12": "Gestão de aprovação",
+  "metodo-13": "Assegurar viabilidade, adequação legal, aprovação nos órgãos e registro em cartório.",
+  "metodo-14": "Lidera: Thaíssa Finotti",
+  "placemaking-1": "Placemaking",
+  "placemaking-2": "Desenhar o lugar a partir da vida <em>que vai acontecer nele.</em>",
+  "placemaking-3": "Antes do traçado, entendemos quem vai morar, visitar e circular. As áreas comuns deixam de ser item de lista e passam a ser o motivo da compra. Toque em um quadrante da roda.",
+  "placemaking-4": "Adaptado de “What makes a great place?”, Project for Public Spaces (PPS).",
+  "projetos-1": "Portfólio",
+  "projetos-2": "Projetos que viraram <em>lugares.</em>",
+  "projetos-3": "Conceituação, placemaking e projetos urbanísticos em Goiás e em outros estados. Abra um projeto para ver as imagens e ampliar as plantas.",
+  "mapa-1": "Onde atuamos",
+  "mapa-2": "Do Cerrado ao litoral, <em>projeto a projeto.</em>",
+  "mapa-3": "Arraste, amplie e toque nos pontos. Os projetos com imagens abrem a galeria; os empreendimentos aprovados mostram tipologia e ano.",
+  "mapa-4": "+",
+  "mapa-5": "−",
+  "mapa-6": "Localização aproximada, pelo município de cada projeto. Limites: IBGE.",
+  "aprovacoes-1": "Gestão de aprovação",
+  "aprovacoes-2": "Projetos que saíram <em>do papel.</em>",
+  "aprovacoes-3": "15",
+  "aprovacoes-4": "empreendimentos conduzidos até a aprovação, de 2014 a 2026: loteamentos, condomínios de lotes e de chácaras, casas seriadas e parque.",
+  "aprovacoes-5": "Portal do Lago, Morrinhos (GO), aprovado em 2017.",
+  "aprovacoes-6": "Projeto",
+  "aprovacoes-7": "Tipologia",
+  "aprovacoes-8": "Local",
+  "aprovacoes-9": "Ano",
+  "socios-1": "Sócios",
+  "socios-2": "Quem desenha <em>a Ávora.</em>",
+  "socios-3": "Sócia · Projetos técnicos e aprovações",
+  "socios-4": "Thaíssa Finotti",
+  "socios-5": "Visão técnica dos empreendimentos",
+  "socios-6": "Urbanista experiente em projetos técnicos e aprovações: garante que cada conceito vire um empreendimento viável, legal e aprovado. 15 anos de mercado imobiliário e áreas afins.",
+  "socios-7": "Arquiteta e Urbanista",
+  "socios-8": "UEG, 2010",
+  "socios-9": "Especialista em Planejamento e Gestão Urbana",
+  "socios-10": "PUC-RJ, 2012",
+  "socios-11": "Especialista em Segurança do Trabalho",
+  "socios-12": "Legale, 2019",
+  "socios-13": "MBA em Direito Imobiliário",
+  "socios-14": "Estácio, 2021",
+  "socios-15": "Rizzo, Tropical, Quantum, Castel, Engemerit, Donemetria, Gab, Biapó, Prefeitura de Uberlândia (MG), Prefeitura de Aragoiânia (GO), Pattro, Terra Ambiental, Arelano, Senac, ITM, Arcaville e Pádua.",
+  "socios-16": "Histórico",
+  "socios-17": "Sócio · Líder estratégico e criativo",
+  "socios-18": "Heitor Lima",
+  "socios-19": "Visão mercadológica e criativa",
+  "socios-20": "Pioneiro do placemaking no Centro-Oeste, define programas de área comum que dão identidade e força de venda aos empreendimentos. 150+ projetos conduzidos.",
+  "socios-21": "Mestre em Urbanismo",
+  "socios-22": "Instituto de Arquitectura Avanzada de Cataluña (IAAC), Espanha, 2024",
+  "socios-23": "Designer especialista em Branding Imobiliário",
+  "socios-24": "UFG, 2018",
+  "socios-25": "MBA em Marketing e Comunicação",
+  "socios-26": "Cambury, 2016",
+  "socios-27": "Advogado, Direito Administrativo",
+  "socios-28": "PUC-GO, 2014",
+  "socios-29": "Rizzo, Serra Silvestre, Tropical, Elmo, Intter, Expand, Home In, Urbanizamos, Biapó, Pinheiro Lima, São Benedito, Rodrigues da Cunha, Places e Polo Imóveis.",
+  "socios-30": "Histórico",
+  "socios-31": "Leitura de mercado que vem da Places",
+  "socios-32": "Heitor é o líder estratégico e criativo da Places Marketing Imobiliário. É essa vivência no mercado real que a Ávora leva para o desenho de cada empreendimento.",
+  "socios-33": "38",
+  "socios-34": "anos de CNPJ da Places",
+  "socios-35": "R$ 15 bi+",
+  "socios-36": "em VGV",
+  "socios-37": "19",
+  "socios-38": "estados",
+  "socios-39": "350+",
+  "socios-40": "projetos imobiliários",
+  "contato-1": "Contato",
+  "contato-2": "Seu empreendimento merece <em>fazer diferente.</em>",
+  "contato-3": "Conte sobre a área e o momento do projeto. Respondemos com os próximos passos e o escopo que faz sentido para você.",
+  "contato-4": "agenciaplaces.com.br",
+  "contato-5": "Abrir ↗",
+  "contato-6": "centralestrategica.com.br",
+  "contato-7": "Abrir ↗",
+  "contato-8": "pinheirolimaholding.com.br",
+  "contato-9": "Abrir ↗",
+  "contato-10": "Nome",
+  "contato-11": "Empresa",
+  "contato-12": "E-mail",
+  "contato-13": "Telefone ou WhatsApp",
+  "contato-14": "Cidade da área",
+  "contato-15": "Tamanho aproximado",
+  "contato-16": "Tipo de empreendimento",
+  "contato-17": "Condomínio horizontal",
+  "contato-18": "Loteamento",
+  "contato-19": "Bairro planejado",
+  "contato-20": "Chácaras ou área rural",
+  "contato-21": "Espaço público ou destino",
+  "contato-22": "Mensagem",
+  "contato-23": "Preparar mensagem",
+  "contato-24": "Sua mensagem está pronta.",
+  "contato-25": "Copiar mensagem",
+  "contato-26": "Editar",
+  "rodape-1": "Lugares para amar viver.",
+  "rodape-2": "Navegar",
+  "rodape-3": "Serviços",
+  "rodape-4": "Placemaking",
+  "rodape-5": "Projetos",
+  "rodape-6": "Mapa",
+  "rodape-7": "Aprovações",
+  "rodape-8": "Contato",
+  "rodape-9": "Grupo",
+  "rodape-10": "Places Marketing Imobiliário",
+  "rodape-11": "Central Estratégica",
+  "rodape-12": "Pinheiro Lima Holding",
+  "rodape-13": "© 2026 Ávora Urbanismo Avançado",
+  "rodape-14": "Imagens de projetos de terceiros com créditos indicados em cada projeto.",
+  "viewer-1": "Carregando imagem…",
+  "viewer-2": "Use a roda do mouse, pinça ou duplo clique para ampliar",
+  "viewer-3": "‹",
+  "viewer-4": "›",
+  "viewer-5": "−",
+  "viewer-6": "+",
+  "viewer-7": "⤢",
+  "viewer-8": "⛶",
+  "meta-title": "Ávora Urbanismo Avançado",
+  "meta-desc": "Ávora Urbanismo Avançado: conceito, projeto e aprovação de empreendimentos horizontais, integrados. Lugares para amar viver."
+ },
+ "attr": {
+  "top-8-alabel": "Ávora Urbanismo Avançado, início",
+  "top-9-alt": "Ávora Urbanismo Avançado",
+  "top-11-alabel": "Seções",
+  "top-12-alabel": "Abrir menu",
+  "inicio-5-alabel": "Apresentação",
+  "inicio-6-alabel": "Imagens em destaque",
+  "uniao-8-alabel": "Diagrama: visão mercadológica e criativa mais visão técnica resultam na Ávora",
+  "servicos-12-alabel": "Frentes de serviço",
+  "placemaking-5-alabel": "Roda do placemaking: o que faz um grande lugar",
+  "projetos-4-alabel": "Filtrar projetos",
+  "mapa-7-alabel": "Mapa do Brasil com os projetos",
+  "mapa-8-alabel": "Enquadramento do mapa",
+  "mapa-9-alabel": "Aproximar",
+  "mapa-10-alabel": "Afastar",
+  "aprovacoes-10-alabel": "Aprovações por ano",
+  "aprovacoes-11-alt": "Vista aérea do loteamento Portal do Lago, em Morrinhos",
+  "socios-41-alt": "Retrato de Thaíssa Finotti",
+  "socios-43-alt": "Retrato de Heitor Lima",
+  "contato-27-href": "https://agenciaplaces.com.br",
+  "contato-28-href": "https://centralestrategica.com.br",
+  "contato-29-href": "https://pinheirolimaholding.com.br",
+  "contato-30-placeholder": "Ex.: Pirenópolis, GO",
+  "contato-31-placeholder": "Ex.: 40 hectares",
+  "contato-32-placeholder": "Em que etapa está o projeto? O que você precisa?",
+  "rodape-15-alt": "Ávora Urbanismo Avançado",
+  "rodape-17-href": "https://agenciaplaces.com.br",
+  "rodape-18-href": "https://centralestrategica.com.br",
+  "rodape-19-href": "https://pinheirolimaholding.com.br",
+  "viewer-9-alabel": "Imagem anterior",
+  "viewer-10-alabel": "Próxima imagem",
+  "viewer-11-alabel": "Afastar",
+  "viewer-12-alabel": "Ampliar",
+  "viewer-13-alabel": "Ajustar à tela",
+  "viewer-14-alabel": "Tela cheia",
+  "viewer-15-alabel": "Imagens do projeto"
+ },
+ "img": {
+  "top-10-img": "img/logo-cream.png",
+  "uniao-9-img": "img/logo-cream.png",
+  "aprovacoes-12-img": "img/portaldolago.webp",
+  "socios-42-img": "img/thaissa.webp",
+  "socios-44-img": "img/heitor.webp",
+  "rodape-16-img": "img/logo-cream.png"
+ },
+ "data": {
+  "cat": {
+   "c": "Conceituação e placemaking",
+   "p": "Projeto urbanístico",
+   "d": "Em desenvolvimento"
+  },
+  "projects": [
+   {
+    "id": "portal-do-sol",
+    "n": "Portal do Sol Noronha",
+    "city": "Senador Canedo",
+    "uf": "GO",
+    "lat": -16.708,
+    "lon": -49.092,
+    "cat": "c",
+    "big": 1,
+    "partner": "Rizzo",
+    "sum": "Condomínio com tema inspirado nos destinos paradisíacos do Brasil: águas claras, palmeiras e clima de resort.",
+    "steps": [
+     [
+      "Benchmark",
+      "Nos conectamos ao time de arquitetura e urbanismo da Rizzo com informações de benchmark de mercado."
+     ],
+     [
+      "Partido urbanístico e temático",
+      "Definimos juntos o partido do empreendimento, com o tema inspirado nos destinos paradisíacos do Brasil."
+     ],
+     [
+      "Ambientes e equipamentos",
+      "Cada espaço de lazer e convivência traduz o conceito na experiência de quem vive ali."
+     ]
+    ],
+    "res": "90% dos lotes da 1ª fase vendidos.",
+    "lazer": [
+     "Piscina adulto",
+     "Piscina infantil",
+     "Piscina tipo praia",
+     "6 quadras de areia",
+     "Quadra poliesportiva",
+     "Campo de futebol",
+     "Academia",
+     "Playground",
+     "Brinquedoteca",
+     "Espaço gourmet",
+     "Salão de festas",
+     "Praça de festas ao ar livre",
+     "Food park",
+     "Adega",
+     "Espaço zen",
+     "Orquidário",
+     "Praça sensorial",
+     "Espaço ecumênico",
+     "Trilha do bosque",
+     "Horta comunitária",
+     "Recarga para carros elétricos"
+    ],
+    "cred": "Conceituação e placemaking da Ávora com o time de arquitetura e urbanismo da Rizzo. Imagens ilustrativas: materiais de divulgação do empreendimento.",
+    "img": [
+     [
+      "portal1",
+      "Vista aérea das piscinas"
+     ],
+     [
+      "portal2",
+      "Piscina adulto"
+     ],
+     [
+      "portal4",
+      "Piscina infantil"
+     ]
+    ]
+   },
+   {
+    "id": "aldeia-do-vale",
+    "n": "Aldeia do Vale Pirenópolis",
+    "city": "Pirenópolis",
+    "uf": "GO",
+    "lat": -15.853,
+    "lon": -48.959,
+    "cat": "c",
+    "big": 1,
+    "partner": "Tropical Urbanismo",
+    "sum": "Segunda moradia para famílias que buscam Pirenópolis para descansar, com referência de hospitalidade e vida no campo.",
+    "steps": [
+     [
+      "Benchmark",
+      "Referência de hospitalidade e vida no campo na Fazenda Boa Vista, do Hotel Fasano."
+     ],
+     [
+      "Curadoria de equipamentos e ambientes",
+      "Espaços que reforçam a atmosfera do icônico condomínio Aldeia do Vale."
+     ],
+     [
+      "Situações para as famílias",
+      "Cenas de uso pensadas para quem procura Pirenópolis e uma segunda moradia."
+     ]
+    ],
+    "lazer": [
+     "Espelho d’água",
+     "Piscina com prainha",
+     "Piscina de borda infinita",
+     "Piscina com lago natural",
+     "Piscina coberta e termal",
+     "Wellness Club",
+     "Ofurô",
+     "Sala de pilates",
+     "Academia",
+     "Lounge bar",
+     "Concierge",
+     "Espaço gourmet",
+     "Fireplace",
+     "Quadras de tênis",
+     "Quadras de areia",
+     "Quadra poliesportiva",
+     "Campo society",
+     "Equipamentos de crossfit",
+     "Trilhas de caminhada",
+     "Playground"
+    ],
+    "cred": "Conceituação e placemaking da Ávora. Projeto de autoria da arquiteta e urbanista Andrea Accioly. Imagens ilustrativas.",
+    "img": [
+     [
+      "aldeia1",
+      "Espelho d’água"
+     ],
+     [
+      "aldeia2",
+      "Piscina com prainha"
+     ],
+     [
+      "aldeia3",
+      "Piscina de borda infinita"
+     ],
+     [
+      "aldeia4",
+      "Playground"
+     ],
+     [
+      "aldeia5",
+      "Vista aérea das áreas de lazer"
+     ]
+    ]
+   },
+   {
+    "id": "gran-lago",
+    "n": "Gran Lago",
+    "city": "Bela Vista de Goiás",
+    "uf": "GO",
+    "lat": -16.972,
+    "lon": -48.953,
+    "cat": "c",
+    "partner": "Urbanizamos",
+    "sum": "Inteligência de produto no eixo da GO-020, com o lago como protagonista do condomínio.",
+    "steps": [
+     [
+      "Benchmark e leitura de mercado",
+      "Referências e análise da concorrência para posicionar o produto."
+     ],
+     [
+      "Conceito do produto",
+      "Com o arquiteto Allan Sávio, definimos o partido do condomínio, com o lago como protagonista."
+     ],
+     [
+      "Curadoria do lazer",
+      "Mais de 40 itens organizados em praças, estares e equipamentos para todas as idades."
+     ]
+    ],
+    "res": "10 mil m² de lazer, 35 mil m² de área verde e lotes de 300 a 561 m², conforme divulgação oficial.",
+    "lazer": [
+     "Lago",
+     "Piscina semiolímpica coberta",
+     "Academia",
+     "Quadra de tênis",
+     "Quadras de beach tennis",
+     "Campo society",
+     "Pump track",
+     "Bike station",
+     "Play aventura",
+     "Casa na árvore",
+     "Camping",
+     "BBQ lounge",
+     "Wine lounge",
+     "Praça de eventos com palco",
+     "Praça de aromas",
+     "Chafariz iluminado",
+     "Estar pet",
+     "Mall comercial"
+    ],
+    "cred": "Consultoria de inteligência de produto da Ávora, com o arquiteto Allan Sávio. Imagens: divulgação do empreendimento.",
+    "img": [
+     [
+      "granlago1",
+      "Lago e pergolado"
+     ],
+     [
+      "granlago2",
+      "Portaria"
+     ]
+    ]
+   },
+   {
+    "id": "verde-vida",
+    "n": "Bairro Parque Verde Vida",
+    "city": "Rio Verde",
+    "uf": "GO",
+    "lat": -17.792,
+    "lon": -50.919,
+    "cat": "c",
+    "partner": "Polo Imóveis",
+    "sum": "O primeiro Bairro Parque do Centro-Oeste: um traçado urbano entremeado por uma estrutura de parque distribuída por todo o bairro.",
+    "steps": [
+     [
+      "Inteligência de produto",
+      "O produto já nasce com forte característica mercadológica e criativa."
+     ],
+     [
+      "Conceito de Bairro Parque",
+      "Verde, convivência e lazer espalhados pelo bairro, e não concentrados num só clube."
+     ],
+     [
+      "Diferenciação real",
+      "Conceito e produto coerentes: a diferença está no projeto, não só na narrativa."
+     ]
+    ],
+    "cred": "Consultoria de inteligência de produto da Ávora. Imagens: divulgação do empreendimento.",
+    "img": [
+     [
+      "verde1",
+      "Pórtico de entrada"
+     ],
+     [
+      "verde2",
+      "Praça das águas"
+     ],
+     [
+      "verde3",
+      "Happy place"
+     ]
+    ]
+   },
+   {
+    "id": "ouro-verde",
+    "n": "Ouro Verde",
+    "city": "Caldazinha",
+    "uf": "GO",
+    "lat": -16.711,
+    "lon": -48.993,
+    "cat": "c",
+    "sum": "Condomínio agroflorestal de segunda moradia: 140 chácaras a partir de 1.000 m², com área reservada para placas solares.",
+    "steps": [
+     [
+      "Contexto e vocação da área",
+      "Análise SWOT e leitura de mercado: um produto que desperta desejo antes da localização."
+     ],
+     [
+      "Posicionamento agroflorestal",
+      "O cinturão verde virou o partido urbanístico: agro + floresta, com clima de fazenda em volta da família."
+     ],
+     [
+      "Configuração de produto e marca",
+      "Equipamentos de baixo custo e alto valor percebido, base para a plataforma de marca."
+     ]
+    ],
+    "cred": "Estudo e programa de placemaking da Ávora, out/2024.",
+    "img": []
+   },
+   {
+    "id": "barra-do-cunhau",
+    "n": "Projeto Barra do Cunhaú",
+    "city": "Canguaretama",
+    "uf": "RN",
+    "lat": -6.38,
+    "lon": -35.129,
+    "cat": "c",
+    "sum": "Conceituação e placemaking no litoral do Rio Grande do Norte.",
+    "img": []
+   },
+   {
+    "id": "localiza-goianapolis",
+    "n": "Projeto Localiza",
+    "city": "Goianápolis",
+    "uf": "GO",
+    "lat": -16.509,
+    "lon": -49.023,
+    "cat": "c",
+    "dev": 1,
+    "sum": "Conceituação e placemaking em desenvolvimento.",
+    "img": []
+   },
+   {
+    "id": "localiza-buena-vista",
+    "n": "Projeto Localiza",
+    "city": "Bairro Buena Vista, Goiânia",
+    "uf": "GO",
+    "lat": -16.6,
+    "lon": -49.33,
+    "cat": "c",
+    "dev": 1,
+    "sum": "Conceituação e placemaking em desenvolvimento.",
+    "img": []
+   },
+   {
+    "id": "torre-forte-santa-barbara",
+    "n": "Projeto Torre Forte",
+    "city": "Santa Bárbara de Goiás",
+    "uf": "GO",
+    "lat": -16.571,
+    "lon": -49.695,
+    "cat": "c",
+    "dev": 1,
+    "sum": "Conceituação e placemaking em desenvolvimento.",
+    "img": []
+   },
+   {
+    "id": "torre-forte-registro",
+    "n": "Projeto Torre Forte",
+    "city": "Registro do Araguaia",
+    "uf": "GO",
+    "lat": -15.731,
+    "lon": -50.739,
+    "cat": "c",
+    "dev": 1,
+    "sum": "Conceituação e placemaking em desenvolvimento.",
+    "img": []
+   },
+   {
+    "id": "jardins-do-cerrado",
+    "n": "Jardins do Cerrado",
+    "city": "Trindade",
+    "uf": "GO",
+    "lat": -16.652,
+    "lon": -49.489,
+    "cat": "p",
+    "partner": "Rizzo",
+    "sum": "Projeto urbanístico com um grande parque de bosque como coração do bairro.",
+    "lazer": [
+     "Bosque",
+     "Pista de caminhada",
+     "Campo de futebol",
+     "Quadra poliesportiva",
+     "Skate park",
+     "Playground",
+     "Praça de brincadeiras",
+     "Mesas de jogos",
+     "Academia ao ar livre"
+    ],
+    "cred": "Projeto urbanístico. Empreendimento Rizzo. Imagens ilustrativas.",
+    "img": [
+     [
+      "jardins1",
+      "Vista aérea do parque"
+     ],
+     [
+      "jardins-plan",
+      "Implantação",
+      1
+     ],
+     [
+      "jardins2",
+      "Praça de brincadeiras"
+     ],
+     [
+      "jardins3",
+      "Playground"
+     ],
+     [
+      "jardins4",
+      "Quadra poliesportiva"
+     ],
+     [
+      "jardins5",
+      "Skate park"
+     ],
+     [
+      "jardins6",
+      "Academia ao ar livre"
+     ]
+    ]
+   },
+   {
+    "id": "hidrolandia",
+    "n": "Estudos em Hidrolândia",
+    "city": "Hidrolândia",
+    "uf": "GO",
+    "lat": -16.962,
+    "lon": -49.228,
+    "cat": "p",
+    "big": 1,
+    "sum": "Cinco estudos conceituais de parcelamento para áreas diferentes no município, com lazer, áreas verdes e quadro de áreas.",
+    "img": [
+     [
+      "hid5",
+      "Estudo com imagem de satélite",
+      1
+     ],
+     [
+      "hid1",
+      "Estudo conceitual",
+      1
+     ],
+     [
+      "hid4",
+      "Estudo conceitual",
+      1
+     ],
+     [
+      "hid2",
+      "Estudo sobre imagem aérea",
+      1
+     ],
+     [
+      "hid3",
+      "Estudo conceitual: área para reforma",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "goianesia",
+    "n": "Projeto Goianésia",
+    "city": "Goianésia",
+    "uf": "GO",
+    "lat": -15.317,
+    "lon": -49.118,
+    "cat": "p",
+    "big": 1,
+    "sum": "Projeto urbanístico com praças de lazer distribuídas entre as quadras.",
+    "img": [
+     [
+      "goianesia1",
+      "Implantação geral",
+      1
+     ],
+     [
+      "goianesia2",
+      "Praça de lazer",
+      1
+     ],
+     [
+      "goianesia3",
+      "Praça de lazer",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "chapada",
+    "n": "Projeto Chapada dos Veadeiros",
+    "city": "Chapada dos Veadeiros",
+    "uf": "GO",
+    "lat": -14.131,
+    "lon": -47.51,
+    "cat": "p",
+    "sum": "Projeto urbanístico com o lazer no centro do desenho, envolvido pela mata.",
+    "img": [
+     [
+      "chapada",
+      "Implantação sobre imagem aérea",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "pirenopolis",
+    "n": "Projeto Pirenópolis",
+    "city": "Pirenópolis",
+    "uf": "GO",
+    "lat": -15.88,
+    "lon": -48.99,
+    "cat": "p",
+    "sum": "Estudo conceitual de parcelamento com usos residenciais, comerciais e de lazer.",
+    "img": [
+     [
+      "pirenopolis",
+      "Estudo conceitual",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "porangatu",
+    "n": "Projeto Porangatu",
+    "city": "Porangatu",
+    "uf": "GO",
+    "lat": -13.44,
+    "lon": -49.149,
+    "cat": "p",
+    "sum": "Estudo conceitual de loteamento com parque linear.",
+    "img": [
+     [
+      "porangatu",
+      "Estudo conceitual",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "vila-pedroso",
+    "n": "Projeto Vila Pedroso",
+    "city": "Goiânia",
+    "uf": "GO",
+    "lat": -16.64,
+    "lon": -49.18,
+    "cat": "p",
+    "sum": "Estudo de área com tipologias de lotes diferentes e via-parque.",
+    "img": [
+     [
+      "pedroso",
+      "Estudo de área",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "jatai",
+    "n": "Projeto Jataí",
+    "city": "Jataí",
+    "uf": "GO",
+    "lat": -17.881,
+    "lon": -51.714,
+    "cat": "p",
+    "sum": "Estudo conceitual de loteamento com área de preservação.",
+    "img": [
+     [
+      "jatai",
+      "Estudo conceitual",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "porto-seguro",
+    "n": "Porto Seguro II",
+    "city": "Senador Canedo",
+    "uf": "GO",
+    "lat": -16.73,
+    "lon": -49.06,
+    "cat": "p",
+    "sum": "Projeto de praça residencial: pista de caminhada, playground, quadra, estares e área de preservação.",
+    "img": [
+     [
+      "portoseguro1",
+      "Praça residencial",
+      1
+     ],
+     [
+      "portoseguro2",
+      "Praça residencial: detalhamento",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "montes-claros",
+    "n": "Projeto Montes Claros de Goiás",
+    "city": "Montes Claros de Goiás",
+    "uf": "GO",
+    "lat": -16.106,
+    "lon": -51.397,
+    "cat": "p",
+    "sum": "Estudo de viabilidade e masterplan às margens do rio.",
+    "cred": "Elaborado durante permanência da profissional no escritório Carto Arquitetura.",
+    "img": [
+     [
+      "montesclaros1",
+      "Masterplan",
+      1
+     ],
+     [
+      "montesclaros2",
+      "Portaria"
+     ]
+    ]
+   },
+   {
+    "id": "claudia",
+    "n": "Projeto Cláudia",
+    "city": "Cláudia",
+    "uf": "MT",
+    "lat": -11.507,
+    "lon": -54.883,
+    "cat": "p",
+    "sum": "Estudo de viabilidade e masterplan com lago e áreas de convivência.",
+    "cred": "Elaborado durante permanência da profissional no escritório Carto Arquitetura.",
+    "img": [
+     [
+      "claudia",
+      "Masterplan"
+     ]
+    ]
+   },
+   {
+    "id": "bela-vista-multiuso",
+    "n": "Projeto Bela Vista de Goiás",
+    "city": "Bela Vista de Goiás",
+    "uf": "GO",
+    "lat": -16.94,
+    "lon": -48.98,
+    "cat": "p",
+    "sum": "Masterplan multiuso.",
+    "cred": "Elaborado durante permanência da profissional no escritório Carto Arquitetura.",
+    "img": []
+   }
+  ],
+  "approvals": [
+   {
+    "n": "Parque Municipal Hugo de Morais",
+    "tipo": "Parque",
+    "city": "Goiânia",
+    "y": 2014,
+    "lat": -16.66,
+    "lon": -49.27
+   },
+   {
+    "n": "Alice Barbosa I",
+    "tipo": "Loteamento aberto",
+    "city": "Goiânia",
+    "y": 2015,
+    "lat": -16.62,
+    "lon": -49.22
+   },
+   {
+    "n": "Luzia Monteiro",
+    "tipo": "Loteamento aberto",
+    "city": "Goiânia",
+    "y": 2016,
+    "lat": -16.73,
+    "lon": -49.31
+   },
+   {
+    "n": "Portal do Lago",
+    "tipo": "Loteamento aberto",
+    "city": "Morrinhos",
+    "y": 2017,
+    "lat": -17.731,
+    "lon": -49.101
+   },
+   {
+    "n": "Estância do Bosque",
+    "tipo": "Condomínio de chácaras",
+    "city": "Santo Antônio de Goiás",
+    "y": 2017,
+    "lat": -16.482,
+    "lon": -49.309
+   },
+   {
+    "n": "São José I",
+    "tipo": "Loteamento aberto",
+    "city": "Goiânia",
+    "y": 2017,
+    "lat": -16.6,
+    "lon": -49.28
+   },
+   {
+    "n": "San Marino",
+    "tipo": "Loteamento aberto",
+    "city": "Goiânia",
+    "y": 2017,
+    "lat": -16.7,
+    "lon": -49.21
+   },
+   {
+    "n": "Portal das Cachoeiras",
+    "tipo": "Condomínio de lotes",
+    "city": "Goiânia",
+    "y": 2023,
+    "lat": -16.58,
+    "lon": -49.25
+   },
+   {
+    "n": "Viver Iporá",
+    "tipo": "Casas seriadas",
+    "city": "Iporá",
+    "y": 2022,
+    "lat": -16.442,
+    "lon": -51.118
+   },
+   {
+    "n": "Vila Pai Eterno",
+    "tipo": "Casas seriadas",
+    "city": "Trindade",
+    "y": 2023,
+    "lat": -16.67,
+    "lon": -49.47
+   },
+   {
+    "n": "Condomínio Veredas da Serra",
+    "tipo": "Casas seriadas",
+    "city": "Aparecida de Goiânia",
+    "y": 2024,
+    "lat": -16.823,
+    "lon": -49.244
+   },
+   {
+    "n": "Porto Seguro II",
+    "tipo": "Loteamento aberto",
+    "city": "Senador Canedo",
+    "y": 2026,
+    "lat": -16.72,
+    "lon": -49.08
+   },
+   {
+    "n": "Nativ",
+    "tipo": "Condomínio de lotes",
+    "city": "Senador Canedo",
+    "y": 2026,
+    "lat": -16.69,
+    "lon": -49.1
+   },
+   {
+    "n": "La Vie d’Or",
+    "tipo": "Condomínio de lotes",
+    "city": "Senador Canedo",
+    "y": 2026,
+    "lat": -16.7,
+    "lon": -49.06
+   },
+   {
+    "n": "Raio de Sol",
+    "tipo": "Loteamento aberto",
+    "city": "Senador Canedo",
+    "y": 2026,
+    "lat": -16.74,
+    "lon": -49.1
+   }
+  ],
+  "hero": [
+   [
+    "aldeia1",
+    "Aldeia do Vale Pirenópolis",
+    "Projeto de Andrea Accioly · conceituação e placemaking Ávora",
+    "aldeia-do-vale"
+   ],
+   [
+    "portal1",
+    "Portal do Sol Noronha",
+    "Senador Canedo (GO) · com o time da Rizzo",
+    "portal-do-sol"
+   ],
+   [
+    "jardins1",
+    "Jardins do Cerrado",
+    "Trindade (GO) · projeto urbanístico",
+    "jardins-do-cerrado"
+   ],
+   [
+    "granlago1",
+    "Gran Lago",
+    "Bela Vista de Goiás (GO) · inteligência de produto",
+    "gran-lago"
+   ],
+   [
+    "verde1",
+    "Bairro Parque Verde Vida",
+    "Rio Verde (GO) · o primeiro Bairro Parque do Centro-Oeste",
+    "verde-vida"
+   ]
+  ],
+  "services": {
+   "c": {
+    "t": "Concepção",
+    "s": "Onde o produto ganha vocação, conceito e desejo, antes de qualquer traço.",
+    "img": [
+     "aldeia2",
+     "Aldeia do Vale Pirenópolis. Projeto de Andrea Accioly."
+    ],
+    "k": "Consultoria / Projeto",
+    "items": [
+     [
+      "Análise vocacional de área",
+      "Leitura do território, do entorno e do mercado para descobrir o que a área pode e deve ser."
+     ],
+     [
+      "Estudo conceitual e programa de necessidades",
+      "Define o que o empreendimento precisa ter e quais potencialidades pode explorar."
+     ],
+     [
+      "Conceituação criativa e temática",
+      "O conceito e a narrativa da experiência do usuário, que guiam projeto e marca."
+     ],
+     [
+      "Pesquisa de fluxos e antropologia urbana",
+      "Como as pessoas vão chegar, circular, se encontrar e viver no lugar."
+     ],
+     [
+      "Estudo de placemaking e atividades",
+      "Programa de áreas comuns, usos e atividades que dão vida ao empreendimento."
+     ],
+     [
+      "Estratégia de marca e place branding",
+      "Nome, posicionamento e identidade do lugar, alinhados ao conceito."
+     ],
+     [
+      "Análise e estudo de vendabilidade",
+      "Produto, mix de lotes e diferenciais testados contra o mercado antes do lançamento."
+     ]
+    ]
+   },
+   "d": {
+    "t": "Desenvolvimento",
+    "s": "O conceito vira projeto, com eficiência de parcelamento e qualidade de lugar.",
+    "img": [
+     "jardins-plan-t",
+     "Jardins do Cerrado, Trindade (GO): implantação."
+    ],
+    "k": "Projeto",
+    "items": [
+     [
+      "Masterplan de bairros planejados",
+      "Estrutura, usos e fases de bairros inteiros."
+     ],
+     [
+      "Condomínio horizontal",
+      "Lotes, vias e áreas comuns do condomínio."
+     ],
+     [
+      "Loteamento",
+      "Parcelamento eficiente e áreas públicas."
+     ],
+     [
+      "Arquitetura paisagística",
+      "Paisagismo que valoriza e dá identidade."
+     ],
+     [
+      "Lugares de uso público",
+      "Praças, parques e espaços de convivência."
+     ],
+     [
+      "Vertical popular",
+      "Implantação de Minha Casa, Minha Vida."
+     ],
+     [
+      "Equipamentos urbanos",
+      "Estruturas de apoio e lazer do lugar."
+     ],
+     [
+      "Gentileza urbana",
+      "Intervenções que qualificam a rua."
+     ],
+     [
+      "Mobiliário urbano e monumentos",
+      "Peças que marcam e identificam o lugar."
+     ]
+    ]
+   },
+   "a": {
+    "t": "Gestão de aprovação",
+    "s": "Segurança técnica e legal para tirar o empreendimento do papel.",
+    "img": [
+     "portaldolago",
+     "Portal do Lago, Morrinhos (GO), aprovado em 2017."
+    ],
+    "items": [
+     [
+      "Viabilidade técnica e adequação",
+      "Topografia, legislação e infraestrutura: o que é possível fazer na área.",
+      "Estudo / Projeto"
+     ],
+     [
+      "Viabilidade financeira e adequação",
+      "Custos, receitas e cenários para validar o negócio antes do projeto.",
+      "Estudo / Projeto"
+     ],
+     [
+      "Adequação legal e legalização",
+      "Ajuste do projeto às exigências urbanísticas, ambientais e municipais.",
+      "Estudo / Projeto"
+     ],
+     [
+      "Trâmite de aprovação",
+      "Condução do processo junto à prefeitura e aos demais órgãos até a aprovação.",
+      "Operacional"
+     ],
+     [
+      "Trâmite de registro",
+      "Registro em cartório para que o empreendimento possa ser comercializado.",
+      "Operacional"
+     ],
+     [
+      "Adequação a protocolos ESG",
+      "Soluções e documentação para sustentabilidade e metas ESG.",
+      "Estudo / Projeto"
+     ],
+     [
+      "Apresentação para funding",
+      "Material técnico e comercial para rodadas de negócio e captação.",
+      "Estudo / Projeto"
+     ]
+    ]
+   }
+  },
+  "wheel": [
+   {
+    "n": "Sociabilidade",
+    "c": "#C3C67C",
+    "t": "#26301F",
+    "d": "Lugares onde as pessoas se encontram, reconhecem vizinhos e sentem orgulho de pertencer.",
+    "q": [
+     "Acolhedor",
+     "Interativo",
+     "Amigável",
+     "Orgulho",
+     "Comunitário",
+     "Cooperativo",
+     "Zelo",
+     "Diverso"
+    ],
+    "m": [
+     "Vida na rua",
+     "Uso noturno",
+     "Trabalho voluntário",
+     "Redes sociais",
+     "Mulheres, crianças e idosos"
+    ]
+   },
+   {
+    "n": "Usos e atividades",
+    "c": "#9FA765",
+    "t": "#1E261A",
+    "d": "Motivos para ir e ficar: atividades ao longo do dia, para todas as idades.",
+    "q": [
+     "Divertido",
+     "Ativo",
+     "Vital",
+     "Especial",
+     "Autêntico",
+     "Útil",
+     "Local",
+     "Festivo",
+     "Sustentável"
+    ],
+    "m": [
+     "Negócios locais",
+     "Uso do solo",
+     "Valor dos imóveis",
+     "Valor dos aluguéis",
+     "Vendas do comércio"
+    ]
+   },
+   {
+    "n": "Conforto e imagem",
+    "c": "#677761",
+    "t": "#EEEFC6",
+    "d": "Segurança, sombra, limpeza e beleza: a primeira impressão que convida a ficar.",
+    "q": [
+     "Seguro",
+     "Limpo",
+     "Verde",
+     "Caminhável",
+     "Convidativo",
+     "Espiritual",
+     "Charmoso",
+     "Atraente",
+     "Histórico"
+    ],
+    "m": [
+     "Índices de crimes",
+     "Saneamento",
+     "Estado dos prédios",
+     "Dados ambientais"
+    ]
+   },
+   {
+    "n": "Acessos e conexões",
+    "c": "#7A6C45",
+    "t": "#EEEFC6",
+    "d": "Chegar com facilidade, entender o caminho e circular a pé com continuidade.",
+    "q": [
+     "Acessível",
+     "Conveniente",
+     "Caminhável",
+     "Legível",
+     "Conectado",
+     "Próximo",
+     "Contínuo"
+    ],
+    "m": [
+     "Uso de vagas",
+     "Fluxo de pedestres",
+     "Uso do transporte público",
+     "Divisão modal",
+     "Dados de tráfego"
+    ]
+   }
+  ],
+  "contact": {
+   "email": "",
+   "whatsapp": ""
+  },
+  "ui": {
+   "facts1": "projetos no portfólio",
+   "facts2": "empreendimentos aprovados",
+   "facts3": "estados com projetos",
+   "svcCount": "serviços",
+   "filterAll": "Todos",
+   "devBadge": "Em desenvolvimento",
+   "devSuffix": "em desenvolvimento",
+   "seeImgs": "Ver {n} imagens",
+   "seeImg": "Ver imagem",
+   "seeDetails": "Ver detalhes",
+   "open": "Abrir",
+   "result": "Resultado",
+   "how": "Como fizemos",
+   "lazer": "Itens de lazer e convivência",
+   "of": "de",
+   "hintPlan": "Planta: use a roda do mouse, pinça ou duplo clique para ampliar",
+   "hintPhoto": "Duplo clique ou pinça para ampliar",
+   "mapViews": [
+    "Brasil",
+    "Goiás",
+    "Grande Goiânia"
+   ],
+   "legend1": "Conceituação e placemaking",
+   "legend2": "Projetos urbanísticos",
+   "legend3": "Empreendimentos aprovados",
+   "approvedIn": "aprovado em",
+   "mapFail": "Não foi possível carregar o mapa.",
+   "qualities": "Qualidades que as pessoas percebem",
+   "indicators": "Indicadores que medem",
+   "wheelCenter": "Lugar",
+   "wheelSub1": "o que faz um",
+   "wheelSub2": "grande lugar?",
+   "msgIntro": "Olá, Ávora! Sou",
+   "msgTipo": "Tipo de empreendimento",
+   "msgCidade": "Cidade da área",
+   "msgArea": "Tamanho aproximado",
+   "msgContato": "Contato",
+   "msgSubject": "Novo projeto",
+   "sendEmail": "Enviar por e-mail",
+   "sendWa": "Enviar pelo WhatsApp",
+   "copied": "Copiada",
+   "copySel": "Selecionada: copie com Ctrl+C",
+   "copy": "Copiar mensagem",
+   "heroOpen": "Abrir projeto"
+  }
+ }
+}

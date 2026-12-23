@@ -1,15 +1,16 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Ávora Urbanismo Avançado</title>
-<meta name="claude:search" content="Site institucional de um escritório de urbanismo avançado, com projetos de loteamentos, condomínios horizontais, bairros planejados e placemaking. O visitante navega pelos serviços, pelo método, por uma roda interativa do placemaking, por uma galeria de projetos com plantas que podem ser ampliadas e por um mapa interativo dos empreendimentos. Visual em verdes e creme, com fotos e plantas em destaque, como o site de um estúdio de arquitetura e urbanismo.">
-<meta name="description" content="Ávora Urbanismo Avançado: conceito, projeto e aprovação de empreendimentos horizontais, integrados. Lugares para amar viver.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/aldeia1.webp" fetchpriority="high">
+<meta content="Site institucional de um escritório de urbanismo avançado, com projetos de loteamentos, condomínios horizontais, bairros planejados e placemaking. O visitante navega pelos serviços, pelo método, por uma roda interativa do placemaking, por uma galeria de projetos com plantas que podem ser ampliadas e por um mapa interativo dos empreendimentos. Visual em verdes e creme, com fotos e plantas em destaque, como o site de um estúdio de arquitetura e urbanismo." name="claude:search"/>
+<meta content="Ávora Urbanismo Avançado: conceito, projeto e aprovação de empreendimentos horizontais, integrados. Lugares para amar viver." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet"/>
+<link as="image" fetchpriority="high" href="img/aldeia1.webp" rel="preload"/>
 <style>
 :root{color-scheme:light dark;--paper:light-dark(#EEEFC6,#1C2418);--paper2:light-dark(#E4E6B6,#232D1E);--card:light-dark(#F7F7E2,#283322);--ink:light-dark(#2F3B28,#EEEFC6);--soft:light-dark(#56624C,#C9CCA2);--line:light-dark(#CCCE9C,#3C4934);--green:#46563B;--deep:#36432D;--capa:#63785E;--lime:#C3C67C;--cream:#EEEFC6;--brown:light-dark(#7A6C45,#D3C48F);--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--g:max(5vw,18px,env(safe-area-inset-left,0px));--max:1240px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -38,10 +39,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .rv{opacity:1;transform:none;transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .js .rv.out{opacity:0;transform:translateY(28px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+html.wait body{opacity:0}
+body{transition:opacity .25s}
 </style>
+<script>document.documentElement.classList.add('wait');setTimeout(()=>document.documentElement.classList.remove('wait'),2500)</script>
 </head>
 <body>
-
 <!-- HEADER -->
 <style>
 #top{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:20px;padding:14px var(--g);color:var(--cream);transition:background .35s,padding .35s,box-shadow .35s}
@@ -67,19 +70,18 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 }
 </style>
 <header id="top">
-  <a class="brand" href="#inicio" aria-label="Ávora Urbanismo Avançado, início"><img src="img/logo-cream.png" alt="Ávora Urbanismo Avançado" width="300" height="108"></a>
-  <nav id="nav" aria-label="Seções">
-    <a href="#ideia">A Ávora</a>
-    <a href="#servicos">Serviços</a>
-    <a href="#placemaking">Placemaking</a>
-    <a href="#projetos">Projetos</a>
-    <a href="#mapa">Mapa</a>
-    <a href="#socios">Sócios</a>
-    <a class="btn fill" href="#contato">Fale com a Ávora</a>
-  </nav>
-  <button id="menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+<a aria-label="Ávora Urbanismo Avançado, início" class="brand" data-ka="aria-label:top-8-alabel" href="#inicio"><img alt="Ávora Urbanismo Avançado" data-ka="alt:top-9-alt" data-ki="top-10-img" height="108" src="img/logo-cream.png" width="300"/></a>
+<nav aria-label="Seções" data-ka="aria-label:top-11-alabel" id="nav">
+<a data-k="top-1" href="#ideia">A Ávora</a>
+<a data-k="top-2" href="#servicos">Serviços</a>
+<a data-k="top-3" href="#placemaking">Placemaking</a>
+<a data-k="top-4" href="#projetos">Projetos</a>
+<a data-k="top-5" href="#mapa">Mapa</a>
+<a data-k="top-6" href="#socios">Sócios</a>
+<a class="btn fill" data-k="top-7" href="#contato">Fale com a Ávora</a>
+</nav>
+<button aria-controls="nav" aria-expanded="false" aria-label="Abrir menu" data-ka="aria-label:top-12-alabel" id="menu"><span></span></button>
 </header>
-
 <!-- HERO -->
 <style>
 #inicio{position:relative;min-height:max(640px,100svh);display:grid;align-items:end;color:var(--cream);background:var(--deep);overflow:hidden;isolation:isolate}
@@ -105,19 +107,18 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 .credit{font-size:13px;color:rgba(238,239,198,.72);text-align:right;max-width:34ch}
 @media(max-width:720px){.slides::after{background:linear-gradient(180deg,rgba(30,38,26,.6) 0%,rgba(30,38,26,.25) 25%,rgba(30,38,26,.55) 50%,rgba(30,38,26,.92) 100%)}.hero-foot{grid-template-columns:1fr}.credit{text-align:left}.dots button:nth-child(n+5){display:none}}
 </style>
-<section id="inicio" aria-label="Apresentação">
-  <div class="slides" id="slides"></div>
-  <div class="hero-in">
-    <h1>Lugares para <em>amar viver.</em></h1>
-    <p>Urbanismo avançado para empreendimentos horizontais: conceito, projeto e aprovação pensados juntos, do primeiro estudo ao registro.</p>
-    <div class="cta"><a class="btn fill" href="#projetos">Ver projetos</a><a class="btn" href="#contato">Conversar sobre uma área</a></div>
-    <div class="hero-foot">
-      <div class="dots" id="dots" role="group" aria-label="Imagens em destaque"></div>
-      <p class="credit" id="credit" aria-live="polite"></p>
-    </div>
-  </div>
+<section aria-label="Apresentação" data-ka="aria-label:inicio-5-alabel" id="inicio">
+<div class="slides" id="slides"></div>
+<div class="hero-in">
+<h1 data-k="inicio-1">Lugares para <em>amar viver.</em></h1>
+<p data-k="inicio-2">Urbanismo avançado para empreendimentos horizontais: conceito, projeto e aprovação pensados juntos, do primeiro estudo ao registro.</p>
+<div class="cta"><a class="btn fill" data-k="inicio-3" href="#projetos">Ver projetos</a><a class="btn" data-k="inicio-4" href="#contato">Conversar sobre uma área</a></div>
+<div class="hero-foot">
+<div aria-label="Imagens em destaque" class="dots" data-ka="aria-label:inicio-6-alabel" id="dots" role="group"></div>
+<p aria-live="polite" class="credit" id="credit"></p>
+</div>
+</div>
 </section>
-
 <!-- IDEIA -->
 <style>
 #ideia .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
@@ -135,23 +136,22 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 .pill-row span{font-size:15px;padding:9px 16px;border-radius:999px;background:var(--paper2)}
 @media(max-width:900px){#ideia .wrap{grid-template-columns:1fr}}
 </style>
-<section id="ideia" class="band">
-  <div class="wrap">
-    <div class="rv">
-      <p class="kick">Somos a renovação</p>
-      <h2>Urbanismo criativo, placemaking e paisagismo <em>estratégico.</em></h2>
-      <p class="lead">A Ávora concebe empreendimentos horizontais com eficiência mercadológica, conceitual e técnica, de forma integrada. O produto nasce viável e desejável ao mesmo tempo: o conceito já considera a aprovação, e o projeto técnico já considera a venda.</p>
-      <div class="pill-row"><span>Pioneirismo</span><span>Inovação</span><span>Experiência</span><span>Resultados</span></div>
-      <div class="facts" id="facts"></div>
-    </div>
-    <div class="fronts rv">
-      <article class="front"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="17"/><path d="M14 30c4-5 8-5 10-2s6 3 10-2M17 18h14"/></svg><h3>Lugares públicos</h3><p>Praças, parques e espaços de convivência desenhados para o uso real das pessoas.</p></article>
-      <article class="front"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 38l12-18 8 11 6-8 10 15z"/><circle cx="34" cy="12" r="4"/></svg><h3>Destinos turísticos</h3><p>Identidade e experiência que transformam território em destino.</p></article>
-      <article class="front"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 40h36M10 40V22l8-6 8 6v18M26 40V16l8-6 8 6v24"/><path d="M15 30h6M31 26h6"/></svg><h3>Produtos imobiliários</h3><p>Bairros, loteamentos e condomínios pensados para vender melhor e viver melhor.</p></article>
-    </div>
-  </div>
+<section class="band" id="ideia">
+<div class="wrap">
+<div class="rv">
+<p class="kick" data-k="ideia-1">Somos a renovação</p>
+<h2 data-k="ideia-2">Urbanismo criativo, placemaking e paisagismo <em>estratégico.</em></h2>
+<p class="lead" data-k="ideia-3">A Ávora concebe empreendimentos horizontais com eficiência mercadológica, conceitual e técnica, de forma integrada. O produto nasce viável e desejável ao mesmo tempo: o conceito já considera a aprovação, e o projeto técnico já considera a venda.</p>
+<div class="pill-row"><span data-k="ideia-4">Pioneirismo</span><span data-k="ideia-5">Inovação</span><span data-k="ideia-6">Experiência</span><span data-k="ideia-7">Resultados</span></div>
+<div class="facts" id="facts"></div>
+</div>
+<div class="fronts rv">
+<article class="front"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 48 48"><circle cx="24" cy="24" r="17"></circle><path d="M14 30c4-5 8-5 10-2s6 3 10-2M17 18h14"></path></svg><h3 data-k="ideia-8">Lugares públicos</h3><p data-k="ideia-9">Praças, parques e espaços de convivência desenhados para o uso real das pessoas.</p></article>
+<article class="front"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 48 48"><path d="M6 38l12-18 8 11 6-8 10 15z"></path><circle cx="34" cy="12" r="4"></circle></svg><h3 data-k="ideia-10">Destinos turísticos</h3><p data-k="ideia-11">Identidade e experiência que transformam território em destino.</p></article>
+<article class="front"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 48 48"><path d="M6 40h36M10 40V22l8-6 8 6v18M26 40V16l8-6 8 6v24"></path><path d="M15 30h6M31 26h6"></path></svg><h3 data-k="ideia-12">Produtos imobiliários</h3><p data-k="ideia-13">Bairros, loteamentos e condomínios pensados para vender melhor e viver melhor.</p></article>
+</div>
+</div>
 </section>
-
 <!-- UNIAO -->
 <style>
 #uniao .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,90px);align-items:center}
@@ -169,21 +169,20 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 @media(max-width:900px){#uniao .wrap{grid-template-columns:1fr}}
 @media(max-width:600px){.venn .c b{font-size:13.5px}.venn .c small{font-size:11.5px}.venn .c{padding:8%}.venn .a div{margin-right:40%}.venn .b div{margin-left:40%}.venn .mid img{width:72px}}
 </style>
-<section id="uniao" class="band dark">
-  <div class="wrap">
-    <div class="rv">
-      <p class="kick">A união</p>
-      <h2>Duas visões, <em>um só projeto.</em></h2>
-      <p class="lead">A visão mercadológica e criativa encontra a visão técnica. Quem desenha o conceito senta à mesa com quem aprova o projeto, desde o primeiro dia. O resultado é um empreendimento com identidade, eficiência de parcelamento e segurança legal.</p>
-    </div>
-    <div class="venn rv" id="venn" role="img" aria-label="Diagrama: visão mercadológica e criativa mais visão técnica resultam na Ávora">
-      <div class="c a"><div><b>Visão mercadológica e criativa</b><small>Heitor Lima</small></div></div>
-      <div class="c b"><div><b>Visão técnica dos empreendimentos</b><small>Thaíssa Finotti</small></div></div>
-      <div class="mid"><img src="img/logo-cream.png" alt=""></div>
-    </div>
-  </div>
+<section class="band dark" id="uniao">
+<div class="wrap">
+<div class="rv">
+<p class="kick" data-k="uniao-1">A união</p>
+<h2 data-k="uniao-2">Duas visões, <em>um só projeto.</em></h2>
+<p class="lead" data-k="uniao-3">A visão mercadológica e criativa encontra a visão técnica. Quem desenha o conceito senta à mesa com quem aprova o projeto, desde o primeiro dia. O resultado é um empreendimento com identidade, eficiência de parcelamento e segurança legal.</p>
+</div>
+<div aria-label="Diagrama: visão mercadológica e criativa mais visão técnica resultam na Ávora" class="venn rv" data-ka="aria-label:uniao-8-alabel" id="venn" role="img">
+<div class="c a"><div><b data-k="uniao-4">Visão mercadológica e criativa</b><small data-k="uniao-5">Heitor Lima</small></div></div>
+<div class="c b"><div><b data-k="uniao-6">Visão técnica dos empreendimentos</b><small data-k="uniao-7">Thaíssa Finotti</small></div></div>
+<div class="mid"><img alt="" data-ki="uniao-9-img" src="img/logo-cream.png"/></div>
+</div>
+</div>
 </section>
-
 <!-- SERVICOS -->
 <style>
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:40px 0 0}
@@ -210,24 +209,23 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 @media(max-width:900px){.panel,.extra{grid-template-columns:1fr}.panel .intro{position:static}}
 @media(max-width:560px){.svcs{grid-template-columns:1fr}}
 </style>
-<section id="servicos" class="band">
-  <div class="wrap">
-    <div class="rv">
-      <p class="kick">Serviços</p>
-      <h2>Do território vazio <em>ao lugar registrado.</em></h2>
-      <p class="lead">Atuamos nas três frentes de um empreendimento horizontal. Podem ser contratadas juntas ou em módulos, de acordo com a etapa do seu projeto.</p>
-    </div>
-    <div class="tabs" role="tablist" aria-label="Frentes de serviço" id="tabs"></div>
-    <div id="svc-panel" role="tabpanel"></div>
-    <div class="extra rv">
-      <h3>Também fazemos</h3>
-      <ul>
-        <li>Desmembramento de área rural</li><li>Memorial descritivo gleba a gleba</li><li>Análise de enquadramento legal</li><li>Coordenação de projetos complementares</li><li>Diretrizes de ocupação dos lotes</li><li>Portal e identidade de acesso</li><li>Programa de uso comum com estruturas móveis</li>
-      </ul>
-    </div>
-  </div>
+<section class="band" id="servicos">
+<div class="wrap">
+<div class="rv">
+<p class="kick" data-k="servicos-1">Serviços</p>
+<h2 data-k="servicos-2">Do território vazio <em>ao lugar registrado.</em></h2>
+<p class="lead" data-k="servicos-3">Atuamos nas três frentes de um empreendimento horizontal. Podem ser contratadas juntas ou em módulos, de acordo com a etapa do seu projeto.</p>
+</div>
+<div aria-label="Frentes de serviço" class="tabs" data-ka="aria-label:servicos-12-alabel" id="tabs" role="tablist"></div>
+<div id="svc-panel" role="tabpanel"></div>
+<div class="extra rv">
+<h3 data-k="servicos-4">Também fazemos</h3>
+<ul>
+<li data-k="servicos-5">Desmembramento de área rural</li><li data-k="servicos-6">Memorial descritivo gleba a gleba</li><li data-k="servicos-7">Análise de enquadramento legal</li><li data-k="servicos-8">Coordenação de projetos complementares</li><li data-k="servicos-9">Diretrizes de ocupação dos lotes</li><li data-k="servicos-10">Portal e identidade de acesso</li><li data-k="servicos-11">Programa de uso comum com estruturas móveis</li>
+</ul>
+</div>
+</div>
 </section>
-
 <!-- METODO -->
 <style>
 #metodo{background:var(--paper2)}
@@ -243,21 +241,20 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 .step small{font-size:14px;color:var(--brown);font-weight:600}
 @media(max-width:820px){.steps{grid-template-columns:1fr;gap:34px}.steps::before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto}.steps .bar{display:none}.step{padding-left:80px;padding-right:0}.step i{position:absolute;left:0;top:0}.step h3{margin-top:8px}}
 </style>
-<section id="metodo" class="band">
-  <div class="wrap">
-    <div class="rv">
-      <p class="kick">Como trabalhamos</p>
-      <h2>Um processo integrado, <em>do conceito ao registro.</em></h2>
-    </div>
-    <div class="steps" id="steps">
-      <span class="bar"></span>
-      <div class="step"><i>i</i><h3>Concepção</h3><p>Descobrir a vocação da área, o conceito e a experiência que vão tornar o produto desejado.</p><small>Lidera: Heitor Lima</small></div>
-      <div class="step"><i>ii</i><h3>Desenvolvimento</h3><p>Transformar o conceito em projeto: masterplan, urbanismo, paisagismo e equipamentos.</p><small>Lideram: Heitor Lima e Thaíssa Finotti</small></div>
-      <div class="step"><i>iii</i><h3>Gestão de aprovação</h3><p>Assegurar viabilidade, adequação legal, aprovação nos órgãos e registro em cartório.</p><small>Lidera: Thaíssa Finotti</small></div>
-    </div>
-  </div>
+<section class="band" id="metodo">
+<div class="wrap">
+<div class="rv">
+<p class="kick" data-k="metodo-1">Como trabalhamos</p>
+<h2 data-k="metodo-2">Um processo integrado, <em>do conceito ao registro.</em></h2>
+</div>
+<div class="steps" id="steps">
+<span class="bar"></span>
+<div class="step"><i data-k="metodo-3">i</i><h3 data-k="metodo-4">Concepção</h3><p data-k="metodo-5">Descobrir a vocação da área, o conceito e a experiência que vão tornar o produto desejado.</p><small data-k="metodo-6">Lidera: Heitor Lima</small></div>
+<div class="step"><i data-k="metodo-7">ii</i><h3 data-k="metodo-8">Desenvolvimento</h3><p data-k="metodo-9">Transformar o conceito em projeto: masterplan, urbanismo, paisagismo e equipamentos.</p><small data-k="metodo-10">Lideram: Heitor Lima e Thaíssa Finotti</small></div>
+<div class="step"><i data-k="metodo-11">iii</i><h3 data-k="metodo-12">Gestão de aprovação</h3><p data-k="metodo-13">Assegurar viabilidade, adequação legal, aprovação nos órgãos e registro em cartório.</p><small data-k="metodo-14">Lidera: Thaíssa Finotti</small></div>
+</div>
+</div>
 </section>
-
 <!-- PLACEMAKING -->
 <style>
 #placemaking .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,5vw,80px);align-items:center}
@@ -278,20 +275,19 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 .pm-note{font-size:13px;color:var(--soft);margin-top:24px}
 @media(max-width:900px){#placemaking .wrap{grid-template-columns:1fr}.pm-info{min-height:0}}
 </style>
-<section id="placemaking" class="band dark">
-  <div class="wrap">
-    <div class="wheel rv" id="wheel" aria-label="Roda do placemaking: o que faz um grande lugar"></div>
-    <div class="pm-info">
-      <p class="kick">Placemaking</p>
-      <h2>Desenhar o lugar a partir da vida <em>que vai acontecer nele.</em></h2>
-      <p class="lead">Antes do traçado, entendemos quem vai morar, visitar e circular. As áreas comuns deixam de ser item de lista e passam a ser o motivo da compra. Toque em um quadrante da roda.</p>
-      <div id="pm-detail" aria-live="polite"></div>
-      <div class="q-btns" id="q-btns"></div>
-      <p class="pm-note">Adaptado de “What makes a great place?”, Project for Public Spaces (PPS).</p>
-    </div>
-  </div>
+<section class="band dark" id="placemaking">
+<div class="wrap">
+<div aria-label="Roda do placemaking: o que faz um grande lugar" class="wheel rv" data-ka="aria-label:placemaking-5-alabel" id="wheel"></div>
+<div class="pm-info">
+<p class="kick" data-k="placemaking-1">Placemaking</p>
+<h2 data-k="placemaking-2">Desenhar o lugar a partir da vida <em>que vai acontecer nele.</em></h2>
+<p class="lead" data-k="placemaking-3">Antes do traçado, entendemos quem vai morar, visitar e circular. As áreas comuns deixam de ser item de lista e passam a ser o motivo da compra. Toque em um quadrante da roda.</p>
+<div aria-live="polite" id="pm-detail"></div>
+<div class="q-btns" id="q-btns"></div>
+<p class="pm-note" data-k="placemaking-4">Adaptado de “What makes a great place?”, Project for Public Spaces (PPS).</p>
+</div>
+</div>
 </section>
-
 <!-- PROJETOS -->
 <style>
 .pj-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
@@ -320,20 +316,19 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 @media(max-width:980px){.card,.card.big{grid-column:span 6}}
 @media(max-width:600px){.card,.card.big{grid-column:span 12}}
 </style>
-<section id="projetos" class="band">
-  <div class="wrap">
-    <div class="pj-head rv">
-      <div>
-        <p class="kick">Portfólio</p>
-        <h2>Projetos que viraram <em>lugares.</em></h2>
-        <p class="lead">Conceituação, placemaking e projetos urbanísticos em Goiás e em outros estados. Abra um projeto para ver as imagens e ampliar as plantas.</p>
-      </div>
-    </div>
-    <div class="filters" id="filters" role="group" aria-label="Filtrar projetos"></div>
-    <div class="grid" id="grid"></div>
-  </div>
+<section class="band" id="projetos">
+<div class="wrap">
+<div class="pj-head rv">
+<div>
+<p class="kick" data-k="projetos-1">Portfólio</p>
+<h2 data-k="projetos-2">Projetos que viraram <em>lugares.</em></h2>
+<p class="lead" data-k="projetos-3">Conceituação, placemaking e projetos urbanísticos em Goiás e em outros estados. Abra um projeto para ver as imagens e ampliar as plantas.</p>
+</div>
+</div>
+<div aria-label="Filtrar projetos" class="filters" data-ka="aria-label:projetos-4-alabel" id="filters" role="group"></div>
+<div class="grid" id="grid"></div>
+</div>
 </section>
-
 <!-- MAPA -->
 <style>
 #mapa{background:var(--deep);color:var(--cream);--soft:#CDD0A5;--line:rgba(238,239,198,.2);--brown:var(--lime);padding-bottom:clamp(40px,6vw,80px)}
@@ -375,29 +370,28 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 .map-note{font-size:13px;color:var(--soft);margin-top:12px}
 @media(max-width:900px){.map-wrap{grid-template-columns:1fr}.map{aspect-ratio:1}.plist{max-height:300px}}
 </style>
-<section id="mapa" class="band">
-  <div class="wrap">
-    <div class="rv">
-      <p class="kick">Onde atuamos</p>
-      <h2>Do Cerrado ao litoral, <em>projeto a projeto.</em></h2>
-      <p class="lead">Arraste, amplie e toque nos pontos. Os projetos com imagens abrem a galeria; os empreendimentos aprovados mostram tipologia e ano.</p>
-    </div>
-    <div class="map-wrap">
-      <div class="map" id="map">
-        <svg id="msvg" viewBox="0 0 4200 4100" aria-label="Mapa do Brasil com os projetos"><g id="mstates"></g><g id="mmun"></g><g id="mpins"></g></svg>
-        <div class="views" id="views" role="group" aria-label="Enquadramento do mapa"></div>
-        <div class="mctl"><button id="zin" aria-label="Aproximar">+</button><button id="zout" aria-label="Afastar">−</button></div>
-        <div class="tip" id="tip"></div>
-      </div>
-      <div class="side">
-        <div class="legend" id="legend"></div>
-        <ul class="plist" id="plist"></ul>
-      </div>
-    </div>
-    <p class="map-note">Localização aproximada, pelo município de cada projeto. Limites: IBGE.</p>
-  </div>
+<section class="band" id="mapa">
+<div class="wrap">
+<div class="rv">
+<p class="kick" data-k="mapa-1">Onde atuamos</p>
+<h2 data-k="mapa-2">Do Cerrado ao litoral, <em>projeto a projeto.</em></h2>
+<p class="lead" data-k="mapa-3">Arraste, amplie e toque nos pontos. Os projetos com imagens abrem a galeria; os empreendimentos aprovados mostram tipologia e ano.</p>
+</div>
+<div class="map-wrap">
+<div class="map" id="map">
+<svg aria-label="Mapa do Brasil com os projetos" data-ka="aria-label:mapa-7-alabel" id="msvg" viewbox="0 0 4200 4100"><g id="mstates"></g><g id="mmun"></g><g id="mpins"></g></svg>
+<div aria-label="Enquadramento do mapa" class="views" data-ka="aria-label:mapa-8-alabel" id="views" role="group"></div>
+<div class="mctl"><button aria-label="Aproximar" data-k="mapa-4" data-ka="aria-label:mapa-9-alabel" id="zin">+</button><button aria-label="Afastar" data-k="mapa-5" data-ka="aria-label:mapa-10-alabel" id="zout">−</button></div>
+<div class="tip" id="tip"></div>
+</div>
+<div class="side">
+<div class="legend" id="legend"></div>
+<ul class="plist" id="plist"></ul>
+</div>
+</div>
+<p class="map-note" data-k="mapa-6">Localização aproximada, pelo município de cada projeto. Limites: IBGE.</p>
+</div>
 </section>
-
 <!-- APROVACOES -->
 <style>
 #aprovacoes .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(30px,5vw,72px);align-items:start}
@@ -422,22 +416,21 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 @media(max-width:900px){#aprovacoes .wrap{grid-template-columns:1fr}}
 @media(max-width:600px){.ap-tbl{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--soft);font-weight:400}}
 </style>
-<section id="aprovacoes" class="band">
-  <div class="wrap">
-    <div class="rv">
-      <p class="kick">Gestão de aprovação</p>
-      <h2>Projetos que saíram <em>do papel.</em></h2>
-      <div class="big-n">15</div>
-      <p class="lead">empreendimentos conduzidos até a aprovação, de 2014 a 2026: loteamentos, condomínios de lotes e de chácaras, casas seriadas e parque.</p>
-      <div class="years out" id="years" aria-label="Aprovações por ano"></div>
-      <figure class="ap-fig"><img src="img/portaldolago.webp" alt="Vista aérea do loteamento Portal do Lago, em Morrinhos" loading="lazy"><figcaption>Portal do Lago, Morrinhos (GO), aprovado em 2017.</figcaption></figure>
-    </div>
-    <div class="rv">
-      <table class="ap-tbl stack" id="aptbl"><thead><tr><th>Projeto</th><th>Tipologia</th><th>Local</th><th>Ano</th></tr></thead><tbody></tbody></table>
-    </div>
-  </div>
+<section class="band" id="aprovacoes">
+<div class="wrap">
+<div class="rv">
+<p class="kick" data-k="aprovacoes-1">Gestão de aprovação</p>
+<h2 data-k="aprovacoes-2">Projetos que saíram <em>do papel.</em></h2>
+<div class="big-n" data-k="aprovacoes-3">15</div>
+<p class="lead" data-k="aprovacoes-4">empreendimentos conduzidos até a aprovação, de 2014 a 2026: loteamentos, condomínios de lotes e de chácaras, casas seriadas e parque.</p>
+<div aria-label="Aprovações por ano" class="years out" data-ka="aria-label:aprovacoes-10-alabel" id="years"></div>
+<figure class="ap-fig"><img alt="Vista aérea do loteamento Portal do Lago, em Morrinhos" data-ka="alt:aprovacoes-11-alt" data-ki="aprovacoes-12-img" loading="lazy" src="img/portaldolago.webp"/><figcaption data-k="aprovacoes-5">Portal do Lago, Morrinhos (GO), aprovado em 2017.</figcaption></figure>
+</div>
+<div class="rv">
+<table class="ap-tbl stack" id="aptbl"><thead><tr><th data-k="aprovacoes-6">Projeto</th><th data-k="aprovacoes-7">Tipologia</th><th data-k="aprovacoes-8">Local</th><th data-k="aprovacoes-9">Ano</th></tr></thead><tbody></tbody></table>
+</div>
+</div>
 </section>
-
 <!-- SOCIOS -->
 <style>
 #socios{background:var(--paper2)}
@@ -466,58 +459,57 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 @media(max-width:1000px){.people{grid-template-columns:1fr}.places{grid-template-columns:1fr}}
 @media(max-width:560px){.person{grid-template-columns:1fr}.person figure{aspect-ratio:1.2}.pnums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section id="socios" class="band">
-  <div class="wrap">
-    <div class="rv">
-      <p class="kick">Sócios</p>
-      <h2>Quem desenha <em>a Ávora.</em></h2>
-    </div>
-    <div class="people">
-      <article class="person rv">
-        <figure><img src="img/thaissa.webp" alt="Retrato de Thaíssa Finotti" loading="lazy"></figure>
-        <div class="tx">
-          <span class="role">Sócia · Projetos técnicos e aprovações</span>
-          <h3>Thaíssa Finotti</h3>
-          <span class="v">Visão técnica dos empreendimentos</span>
-          <p>Urbanista experiente em projetos técnicos e aprovações: garante que cada conceito vire um empreendimento viável, legal e aprovado. 15 anos de mercado imobiliário e áreas afins.</p>
-          <ul>
-            <li>Arquiteta e Urbanista<span>UEG, 2010</span></li>
-            <li>Especialista em Planejamento e Gestão Urbana<span>PUC-RJ, 2012</span></li>
-            <li>Especialista em Segurança do Trabalho<span>Legale, 2019</span></li>
-            <li>MBA em Direito Imobiliário<span>Estácio, 2021</span></li>
-          </ul>
-          <details><summary>Histórico</summary>Rizzo, Tropical, Quantum, Castel, Engemerit, Donemetria, Gab, Biapó, Prefeitura de Uberlândia (MG), Prefeitura de Aragoiânia (GO), Pattro, Terra Ambiental, Arelano, Senac, ITM, Arcaville e Pádua.</details>
-        </div>
-      </article>
-      <article class="person rv">
-        <figure><img src="img/heitor.webp" alt="Retrato de Heitor Lima" loading="lazy"></figure>
-        <div class="tx">
-          <span class="role">Sócio · Líder estratégico e criativo</span>
-          <h3>Heitor Lima</h3>
-          <span class="v">Visão mercadológica e criativa</span>
-          <p>Pioneiro do placemaking no Centro-Oeste, define programas de área comum que dão identidade e força de venda aos empreendimentos. 150+ projetos conduzidos.</p>
-          <ul>
-            <li>Mestre em Urbanismo<span>Instituto de Arquitectura Avanzada de Cataluña (IAAC), Espanha, 2024</span></li>
-            <li>Designer especialista em Branding Imobiliário<span>UFG, 2018</span></li>
-            <li>MBA em Marketing e Comunicação<span>Cambury, 2016</span></li>
-            <li>Advogado, Direito Administrativo<span>PUC-GO, 2014</span></li>
-          </ul>
-          <details><summary>Histórico</summary>Rizzo, Serra Silvestre, Tropical, Elmo, Intter, Expand, Home In, Urbanizamos, Biapó, Pinheiro Lima, São Benedito, Rodrigues da Cunha, Places e Polo Imóveis.</details>
-        </div>
-      </article>
-    </div>
-    <div class="places rv">
-      <div><h3>Leitura de mercado que vem da Places</h3><p>Heitor é o líder estratégico e criativo da Places Marketing Imobiliário. É essa vivência no mercado real que a Ávora leva para o desenho de cada empreendimento.</p></div>
-      <div class="pnums">
-        <div><b>38</b><span>anos de CNPJ da Places</span></div>
-        <div><b>R$ 15 bi+</b><span>em VGV</span></div>
-        <div><b>19</b><span>estados</span></div>
-        <div><b>350+</b><span>projetos imobiliários</span></div>
-      </div>
-    </div>
-  </div>
+<section class="band" id="socios">
+<div class="wrap">
+<div class="rv">
+<p class="kick" data-k="socios-1">Sócios</p>
+<h2 data-k="socios-2">Quem desenha <em>a Ávora.</em></h2>
+</div>
+<div class="people">
+<article class="person rv">
+<figure><img alt="Retrato de Thaíssa Finotti" data-ka="alt:socios-41-alt" data-ki="socios-42-img" loading="lazy" src="img/thaissa.webp"/></figure>
+<div class="tx">
+<span class="role" data-k="socios-3">Sócia · Projetos técnicos e aprovações</span>
+<h3 data-k="socios-4">Thaíssa Finotti</h3>
+<span class="v" data-k="socios-5">Visão técnica dos empreendimentos</span>
+<p data-k="socios-6">Urbanista experiente em projetos técnicos e aprovações: garante que cada conceito vire um empreendimento viável, legal e aprovado. 15 anos de mercado imobiliário e áreas afins.</p>
+<ul>
+<li><span data-k="socios-7">Arquiteta e Urbanista</span><span data-k="socios-8">UEG, 2010</span></li>
+<li><span data-k="socios-9">Especialista em Planejamento e Gestão Urbana</span><span data-k="socios-10">PUC-RJ, 2012</span></li>
+<li><span data-k="socios-11">Especialista em Segurança do Trabalho</span><span data-k="socios-12">Legale, 2019</span></li>
+<li><span data-k="socios-13">MBA em Direito Imobiliário</span><span data-k="socios-14">Estácio, 2021</span></li>
+</ul>
+<details><summary data-k="socios-16">Histórico</summary><span data-k="socios-15">Rizzo, Tropical, Quantum, Castel, Engemerit, Donemetria, Gab, Biapó, Prefeitura de Uberlândia (MG), Prefeitura de Aragoiânia (GO), Pattro, Terra Ambiental, Arelano, Senac, ITM, Arcaville e Pádua.</span></details>
+</div>
+</article>
+<article class="person rv">
+<figure><img alt="Retrato de Heitor Lima" data-ka="alt:socios-43-alt" data-ki="socios-44-img" loading="lazy" src="img/heitor.webp"/></figure>
+<div class="tx">
+<span class="role" data-k="socios-17">Sócio · Líder estratégico e criativo</span>
+<h3 data-k="socios-18">Heitor Lima</h3>
+<span class="v" data-k="socios-19">Visão mercadológica e criativa</span>
+<p data-k="socios-20">Pioneiro do placemaking no Centro-Oeste, define programas de área comum que dão identidade e força de venda aos empreendimentos. 150+ projetos conduzidos.</p>
+<ul>
+<li><span data-k="socios-21">Mestre em Urbanismo</span><span data-k="socios-22">Instituto de Arquitectura Avanzada de Cataluña (IAAC), Espanha, 2024</span></li>
+<li><span data-k="socios-23">Designer especialista em Branding Imobiliário</span><span data-k="socios-24">UFG, 2018</span></li>
+<li><span data-k="socios-25">MBA em Marketing e Comunicação</span><span data-k="socios-26">Cambury, 2016</span></li>
+<li><span data-k="socios-27">Advogado, Direito Administrativo</span><span data-k="socios-28">PUC-GO, 2014</span></li>
+</ul>
+<details><summary data-k="socios-30">Histórico</summary><span data-k="socios-29">Rizzo, Serra Silvestre, Tropical, Elmo, Intter, Expand, Home In, Urbanizamos, Biapó, Pinheiro Lima, São Benedito, Rodrigues da Cunha, Places e Polo Imóveis.</span></details>
+</div>
+</article>
+</div>
+<div class="places rv">
+<div><h3 data-k="socios-31">Leitura de mercado que vem da Places</h3><p data-k="socios-32">Heitor é o líder estratégico e criativo da Places Marketing Imobiliário. É essa vivência no mercado real que a Ávora leva para o desenho de cada empreendimento.</p></div>
+<div class="pnums">
+<div><b data-k="socios-33">38</b><span data-k="socios-34">anos de CNPJ da Places</span></div>
+<div><b data-k="socios-35">R$ 15 bi+</b><span data-k="socios-36">em VGV</span></div>
+<div><b data-k="socios-37">19</b><span data-k="socios-38">estados</span></div>
+<div><b data-k="socios-39">350+</b><span data-k="socios-40">projetos imobiliários</span></div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- CONTATO -->
 <style>
 #contato .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(30px,5vw,80px);align-items:start}
@@ -545,46 +537,45 @@ body.nav-open #nav{transform:none;visibility:visible;transition:transform .5s cu
 @media(max-width:900px){#contato .wrap{grid-template-columns:1fr}}
 @media(max-width:520px){.form{grid-template-columns:1fr}}
 </style>
-<section id="contato" class="band dark">
-  <div class="wrap">
-    <div class="rv">
-      <p class="kick">Contato</p>
-      <h2>Seu empreendimento merece <em>fazer diferente.</em></h2>
-      <p class="lead">Conte sobre a área e o momento do projeto. Respondemos com os próximos passos e o escopo que faz sentido para você.</p>
-      <div class="ways">
-        <a href="https://agenciaplaces.com.br" target="_blank" rel="noopener">agenciaplaces.com.br <span>Abrir ↗</span></a>
-        <a href="https://centralestrategica.com.br" target="_blank" rel="noopener">centralestrategica.com.br <span>Abrir ↗</span></a>
-        <a href="https://pinheirolimaholding.com.br" target="_blank" rel="noopener">pinheirolimaholding.com.br <span>Abrir ↗</span></a>
-      </div>
-    </div>
-    <div class="rv">
-      <form class="form" id="form" novalidate>
-        <label>Nome<input id="f-nome" name="nome" autocomplete="name" required></label>
-        <label>Empresa<input id="f-empresa" name="empresa" autocomplete="organization"></label>
-        <label>E-mail<input id="f-email" name="email" type="email" autocomplete="email" required></label>
-        <label>Telefone ou WhatsApp<input id="f-tel" name="telefone" type="tel" autocomplete="tel"></label>
-        <label>Cidade da área<input id="f-cidade" name="cidade" placeholder="Ex.: Pirenópolis, GO"></label>
-        <label>Tamanho aproximado<input id="f-area" name="area" placeholder="Ex.: 40 hectares"></label>
-        <div class="w"><p style="margin:0 0 8px;font-size:14px;font-weight:600;color:#DCDFB5">Tipo de empreendimento</p>
-          <div class="seg">
-            <label><input type="radio" name="tipo" id="t1" value="Condomínio horizontal" checked><span>Condomínio horizontal</span></label>
-            <label><input type="radio" name="tipo" id="t2" value="Loteamento"><span>Loteamento</span></label>
-            <label><input type="radio" name="tipo" id="t3" value="Bairro planejado"><span>Bairro planejado</span></label>
-            <label><input type="radio" name="tipo" id="t4" value="Chácaras ou área rural"><span>Chácaras ou área rural</span></label>
-            <label><input type="radio" name="tipo" id="t5" value="Espaço público ou destino"><span>Espaço público ou destino</span></label>
-          </div></div>
-        <label class="w">Mensagem<textarea id="f-msg" name="mensagem" placeholder="Em que etapa está o projeto? O que você precisa?"></textarea></label>
-        <button class="btn fill" type="submit">Preparar mensagem</button>
-      </form>
-      <div class="done" id="done" aria-live="polite">
-        <b>Sua mensagem está pronta.</b>
-        <pre id="msg-out"></pre>
-        <div class="cta"><button class="btn fill" id="copy" type="button">Copiar mensagem</button><span id="send-links" class="cta"></span><button class="btn" id="again" type="button">Editar</button></div>
-      </div>
-    </div>
-  </div>
+<section class="band dark" id="contato">
+<div class="wrap">
+<div class="rv">
+<p class="kick" data-k="contato-1">Contato</p>
+<h2 data-k="contato-2">Seu empreendimento merece <em>fazer diferente.</em></h2>
+<p class="lead" data-k="contato-3">Conte sobre a área e o momento do projeto. Respondemos com os próximos passos e o escopo que faz sentido para você.</p>
+<div class="ways">
+<a data-ka="href:contato-27-href" href="https://agenciaplaces.com.br" rel="noopener" target="_blank"><span data-k="contato-4">agenciaplaces.com.br</span> <span data-k="contato-5">Abrir ↗</span></a>
+<a data-ka="href:contato-28-href" href="https://centralestrategica.com.br" rel="noopener" target="_blank"><span data-k="contato-6">centralestrategica.com.br</span> <span data-k="contato-7">Abrir ↗</span></a>
+<a data-ka="href:contato-29-href" href="https://pinheirolimaholding.com.br" rel="noopener" target="_blank"><span data-k="contato-8">pinheirolimaholding.com.br</span> <span data-k="contato-9">Abrir ↗</span></a>
+</div>
+</div>
+<div class="rv">
+<form class="form" id="form" novalidate="">
+<label><span data-k="contato-10">Nome</span><input autocomplete="name" id="f-nome" name="nome" required=""/></label>
+<label><span data-k="contato-11">Empresa</span><input autocomplete="organization" id="f-empresa" name="empresa"/></label>
+<label><span data-k="contato-12">E-mail</span><input autocomplete="email" id="f-email" name="email" required="" type="email"/></label>
+<label><span data-k="contato-13">Telefone ou WhatsApp</span><input autocomplete="tel" id="f-tel" name="telefone" type="tel"/></label>
+<label><span data-k="contato-14">Cidade da área</span><input data-ka="placeholder:contato-30-placeholder" id="f-cidade" name="cidade" placeholder="Ex.: Pirenópolis, GO"/></label>
+<label><span data-k="contato-15">Tamanho aproximado</span><input data-ka="placeholder:contato-31-placeholder" id="f-area" name="area" placeholder="Ex.: 40 hectares"/></label>
+<div class="w"><p data-k="contato-16" style="margin:0 0 8px;font-size:14px;font-weight:600;color:#DCDFB5">Tipo de empreendimento</p>
+<div class="seg">
+<label><input checked="" id="t1" name="tipo" type="radio" value="Condomínio horizontal"/><span data-k="contato-17">Condomínio horizontal</span></label>
+<label><input id="t2" name="tipo" type="radio" value="Loteamento"/><span data-k="contato-18">Loteamento</span></label>
+<label><input id="t3" name="tipo" type="radio" value="Bairro planejado"/><span data-k="contato-19">Bairro planejado</span></label>
+<label><input id="t4" name="tipo" type="radio" value="Chácaras ou área rural"/><span data-k="contato-20">Chácaras ou área rural</span></label>
+<label><input id="t5" name="tipo" type="radio" value="Espaço público ou destino"/><span data-k="contato-21">Espaço público ou destino</span></label>
+</div></div>
+<label class="w"><span data-k="contato-22">Mensagem</span><textarea data-ka="placeholder:contato-32-placeholder" id="f-msg" name="mensagem" placeholder="Em que etapa está o projeto? O que você precisa?"></textarea></label>
+<button class="btn fill" data-k="contato-23" type="submit">Preparar mensagem</button>
+</form>
+<div aria-live="polite" class="done" id="done">
+<b data-k="contato-24">Sua mensagem está pronta.</b>
+<pre id="msg-out"></pre>
+<div class="cta"><button class="btn fill" data-k="contato-25" id="copy" type="button">Copiar mensagem</button><span class="cta" id="send-links"></span><button class="btn" data-k="contato-26" id="again" type="button">Editar</button></div>
+</div>
+</div>
+</div>
 </section>
-
 <!-- FOOTER -->
 <style>
 footer{background:var(--deep);color:var(--cream);padding:56px var(--g) 36px}
@@ -598,14 +589,13 @@ footer .bot{grid-column:1/-1;border-top:1px solid rgba(238,239,198,.18);padding-
 @media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
 </style>
 <footer>
-  <div class="wrap">
-    <div><img src="img/logo-cream.png" alt="Ávora Urbanismo Avançado" loading="lazy"><div class="tg">Lugares para amar viver.</div></div>
-    <div><h4>Navegar</h4><ul><li><a href="#servicos">Serviços</a></li><li><a href="#placemaking">Placemaking</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#mapa">Mapa</a></li><li><a href="#aprovacoes">Aprovações</a></li><li><a href="#contato">Contato</a></li></ul></div>
-    <div><h4>Grupo</h4><ul><li><a href="https://agenciaplaces.com.br" target="_blank" rel="noopener">Places Marketing Imobiliário</a></li><li><a href="https://centralestrategica.com.br" target="_blank" rel="noopener">Central Estratégica</a></li><li><a href="https://pinheirolimaholding.com.br" target="_blank" rel="noopener">Pinheiro Lima Holding</a></li></ul></div>
-    <div class="bot"><span>© 2026 Ávora Urbanismo Avançado</span><span>Imagens de projetos de terceiros com créditos indicados em cada projeto.</span></div>
-  </div>
+<div class="wrap">
+<div><img alt="Ávora Urbanismo Avançado" data-ka="alt:rodape-15-alt" data-ki="rodape-16-img" loading="lazy" src="img/logo-cream.png"/><div class="tg" data-k="rodape-1">Lugares para amar viver.</div></div>
+<div><h4 data-k="rodape-2">Navegar</h4><ul><li><a data-k="rodape-3" href="#servicos">Serviços</a></li><li><a data-k="rodape-4" href="#placemaking">Placemaking</a></li><li><a data-k="rodape-5" href="#projetos">Projetos</a></li><li><a data-k="rodape-6" href="#mapa">Mapa</a></li><li><a data-k="rodape-7" href="#aprovacoes">Aprovações</a></li><li><a data-k="rodape-8" href="#contato">Contato</a></li></ul></div>
+<div><h4 data-k="rodape-9">Grupo</h4><ul><li><a data-k="rodape-10" data-ka="href:rodape-17-href" href="https://agenciaplaces.com.br" rel="noopener" target="_blank">Places Marketing Imobiliário</a></li><li><a data-k="rodape-11" data-ka="href:rodape-18-href" href="https://centralestrategica.com.br" rel="noopener" target="_blank">Central Estratégica</a></li><li><a data-k="rodape-12" data-ka="href:rodape-19-href" href="https://pinheirolimaholding.com.br" rel="noopener" target="_blank">Pinheiro Lima Holding</a></li></ul></div>
+<div class="bot"><span data-k="rodape-13">© 2026 Ávora Urbanismo Avançado</span><span data-k="rodape-14">Imagens de projetos de terceiros com créditos indicados em cada projeto.</span></div>
+</div>
 </footer>
-
 <!-- VIEWER -->
 <style>
 #viewer{position:fixed;inset:0;z-index:100;background:#12170F;color:var(--cream);display:none;grid-template-columns:minmax(0,1fr) 400px;grid-template-rows:minmax(0,1fr) auto}
@@ -653,100 +643,39 @@ footer .bot{grid-column:1/-1;border-top:1px solid rgba(238,239,198,.18);padding-
 .vnav{width:44px;height:44px}
 }
 </style>
-<div id="viewer" role="dialog" aria-modal="true" aria-labelledby="v-title">
-  <div class="stage" id="stage">
-    <img id="vimg" alt="">
-    <div class="load" id="vload">Carregando imagem…</div>
-    <div class="hint" id="hint">Use a roda do mouse, pinça ou duplo clique para ampliar</div>
-    <button class="vnav p" id="vprev" aria-label="Imagem anterior">‹</button>
-    <button class="vnav n" id="vnext" aria-label="Próxima imagem">›</button>
-    <div class="vctl"><button id="vout" aria-label="Afastar">−</button><output id="vz">100%</output><button id="vin" aria-label="Ampliar">+</button><button id="vfit" aria-label="Ajustar à tela">⤢</button><button id="vfs" aria-label="Tela cheia">⛶</button></div>
-  </div>
-  <div class="thumbs" id="thumbs" aria-label="Imagens do projeto"></div>
-  <aside class="vinfo" id="vinfo"></aside>
+<div aria-labelledby="v-title" aria-modal="true" id="viewer" role="dialog">
+<div class="stage" id="stage">
+<img alt="" id="vimg"/>
+<div class="load" data-k="viewer-1" id="vload">Carregando imagem…</div>
+<div class="hint" data-k="viewer-2" id="hint">Use a roda do mouse, pinça ou duplo clique para ampliar</div>
+<button aria-label="Imagem anterior" class="vnav p" data-k="viewer-3" data-ka="aria-label:viewer-9-alabel" id="vprev">‹</button>
+<button aria-label="Próxima imagem" class="vnav n" data-k="viewer-4" data-ka="aria-label:viewer-10-alabel" id="vnext">›</button>
+<div class="vctl"><button aria-label="Afastar" data-k="viewer-5" data-ka="aria-label:viewer-11-alabel" id="vout">−</button><output id="vz">100%</output><button aria-label="Ampliar" data-k="viewer-6" data-ka="aria-label:viewer-12-alabel" id="vin">+</button><button aria-label="Ajustar à tela" data-k="viewer-7" data-ka="aria-label:viewer-13-alabel" id="vfit">⤢</button><button aria-label="Tela cheia" data-k="viewer-8" data-ka="aria-label:viewer-14-alabel" id="vfs">⛶</button></div>
 </div>
-
+<div aria-label="Imagens do projeto" class="thumbs" data-ka="aria-label:viewer-15-alabel" id="thumbs"></div>
+<aside class="vinfo" id="vinfo"></aside>
+</div>
 <script>
 document.documentElement.classList.add('js');
-{
-/* ---------- DATA ---------- */
-const CAT={c:'Conceituação e placemaking',p:'Projeto urbanístico',d:'Em desenvolvimento'};
-const P=[
-{id:'portal-do-sol',n:'Portal do Sol Noronha',city:'Senador Canedo',uf:'GO',lat:-16.708,lon:-49.092,cat:'c',big:1,partner:'Rizzo',
- sum:'Condomínio com tema inspirado nos destinos paradisíacos do Brasil: águas claras, palmeiras e clima de resort.',
- steps:[['Benchmark','Nos conectamos ao time de arquitetura e urbanismo da Rizzo com informações de benchmark de mercado.'],['Partido urbanístico e temático','Definimos juntos o partido do empreendimento, com o tema inspirado nos destinos paradisíacos do Brasil.'],['Ambientes e equipamentos','Cada espaço de lazer e convivência traduz o conceito na experiência de quem vive ali.']],
- res:'90% dos lotes da 1ª fase vendidos.',
- lazer:['Piscina adulto','Piscina infantil','Piscina tipo praia','6 quadras de areia','Quadra poliesportiva','Campo de futebol','Academia','Playground','Brinquedoteca','Espaço gourmet','Salão de festas','Praça de festas ao ar livre','Food park','Adega','Espaço zen','Orquidário','Praça sensorial','Espaço ecumênico','Trilha do bosque','Horta comunitária','Recarga para carros elétricos'],
- cred:'Conceituação e placemaking da Ávora com o time de arquitetura e urbanismo da Rizzo. Imagens ilustrativas: materiais de divulgação do empreendimento.',
- img:[['portal1','Vista aérea das piscinas'],['portal2','Piscina adulto'],['portal4','Piscina infantil']]},
-{id:'aldeia-do-vale',n:'Aldeia do Vale Pirenópolis',city:'Pirenópolis',uf:'GO',lat:-15.853,lon:-48.959,cat:'c',big:1,partner:'Tropical Urbanismo',
- sum:'Segunda moradia para famílias que buscam Pirenópolis para descansar, com referência de hospitalidade e vida no campo.',
- steps:[['Benchmark','Referência de hospitalidade e vida no campo na Fazenda Boa Vista, do Hotel Fasano.'],['Curadoria de equipamentos e ambientes','Espaços que reforçam a atmosfera do icônico condomínio Aldeia do Vale.'],['Situações para as famílias','Cenas de uso pensadas para quem procura Pirenópolis e uma segunda moradia.']],
- lazer:['Espelho d’água','Piscina com prainha','Piscina de borda infinita','Piscina com lago natural','Piscina coberta e termal','Wellness Club','Ofurô','Sala de pilates','Academia','Lounge bar','Concierge','Espaço gourmet','Fireplace','Quadras de tênis','Quadras de areia','Quadra poliesportiva','Campo society','Equipamentos de crossfit','Trilhas de caminhada','Playground'],
- cred:'Conceituação e placemaking da Ávora. Projeto de autoria da arquiteta e urbanista Andrea Accioly. Imagens ilustrativas.',
- img:[['aldeia1','Espelho d’água'],['aldeia2','Piscina com prainha'],['aldeia3','Piscina de borda infinita'],['aldeia4','Playground'],['aldeia5','Vista aérea das áreas de lazer']]},
-{id:'gran-lago',n:'Gran Lago',city:'Bela Vista de Goiás',uf:'GO',lat:-16.972,lon:-48.953,cat:'c',partner:'Urbanizamos',
- sum:'Inteligência de produto no eixo da GO-020, com o lago como protagonista do condomínio.',
- steps:[['Benchmark e leitura de mercado','Referências e análise da concorrência para posicionar o produto.'],['Conceito do produto','Com o arquiteto Allan Sávio, definimos o partido do condomínio, com o lago como protagonista.'],['Curadoria do lazer','Mais de 40 itens organizados em praças, estares e equipamentos para todas as idades.']],
- res:'10 mil m² de lazer, 35 mil m² de área verde e lotes de 300 a 561 m², conforme divulgação oficial.',
- lazer:['Lago','Piscina semiolímpica coberta','Academia','Quadra de tênis','Quadras de beach tennis','Campo society','Pump track','Bike station','Play aventura','Casa na árvore','Camping','BBQ lounge','Wine lounge','Praça de eventos com palco','Praça de aromas','Chafariz iluminado','Estar pet','Mall comercial'],
- cred:'Consultoria de inteligência de produto da Ávora, com o arquiteto Allan Sávio. Imagens: divulgação do empreendimento.',
- img:[['granlago1','Lago e pergolado'],['granlago2','Portaria']]},
-{id:'verde-vida',n:'Bairro Parque Verde Vida',city:'Rio Verde',uf:'GO',lat:-17.792,lon:-50.919,cat:'c',partner:'Polo Imóveis',
- sum:'O primeiro Bairro Parque do Centro-Oeste: um traçado urbano entremeado por uma estrutura de parque distribuída por todo o bairro.',
- steps:[['Inteligência de produto','O produto já nasce com forte característica mercadológica e criativa.'],['Conceito de Bairro Parque','Verde, convivência e lazer espalhados pelo bairro, e não concentrados num só clube.'],['Diferenciação real','Conceito e produto coerentes: a diferença está no projeto, não só na narrativa.']],
- cred:'Consultoria de inteligência de produto da Ávora. Imagens: divulgação do empreendimento.',
- img:[['verde1','Pórtico de entrada'],['verde2','Praça das águas'],['verde3','Happy place']]},
-{id:'ouro-verde',n:'Ouro Verde',city:'Caldazinha',uf:'GO',lat:-16.711,lon:-48.993,cat:'c',
- sum:'Condomínio agroflorestal de segunda moradia: 140 chácaras a partir de 1.000 m², com área reservada para placas solares.',
- steps:[['Contexto e vocação da área','Análise SWOT e leitura de mercado: um produto que desperta desejo antes da localização.'],['Posicionamento agroflorestal','O cinturão verde virou o partido urbanístico: agro + floresta, com clima de fazenda em volta da família.'],['Configuração de produto e marca','Equipamentos de baixo custo e alto valor percebido, base para a plataforma de marca.']],
- cred:'Estudo e programa de placemaking da Ávora, out/2024.',img:[]},
-{id:'barra-do-cunhau',n:'Projeto Barra do Cunhaú',city:'Canguaretama',uf:'RN',lat:-6.38,lon:-35.129,cat:'c',sum:'Conceituação e placemaking no litoral do Rio Grande do Norte.',img:[]},
-{id:'localiza-goianapolis',n:'Projeto Localiza',city:'Goianápolis',uf:'GO',lat:-16.509,lon:-49.023,cat:'c',dev:1,sum:'Conceituação e placemaking em desenvolvimento.',img:[]},
-{id:'localiza-buena-vista',n:'Projeto Localiza',city:'Bairro Buena Vista, Goiânia',uf:'GO',lat:-16.6,lon:-49.33,cat:'c',dev:1,sum:'Conceituação e placemaking em desenvolvimento.',img:[]},
-{id:'torre-forte-santa-barbara',n:'Projeto Torre Forte',city:'Santa Bárbara de Goiás',uf:'GO',lat:-16.571,lon:-49.695,cat:'c',dev:1,sum:'Conceituação e placemaking em desenvolvimento.',img:[]},
-{id:'torre-forte-registro',n:'Projeto Torre Forte',city:'Registro do Araguaia',uf:'GO',lat:-15.731,lon:-50.739,cat:'c',dev:1,sum:'Conceituação e placemaking em desenvolvimento.',img:[]},
-{id:'jardins-do-cerrado',n:'Jardins do Cerrado',city:'Trindade',uf:'GO',lat:-16.652,lon:-49.489,cat:'p',partner:'Rizzo',
- sum:'Projeto urbanístico com um grande parque de bosque como coração do bairro.',
- lazer:['Bosque','Pista de caminhada','Campo de futebol','Quadra poliesportiva','Skate park','Playground','Praça de brincadeiras','Mesas de jogos','Academia ao ar livre'],
- cred:'Projeto urbanístico. Empreendimento Rizzo. Imagens ilustrativas.',
- img:[['jardins1','Vista aérea do parque'],['jardins-plan','Implantação',1],['jardins2','Praça de brincadeiras'],['jardins3','Playground'],['jardins4','Quadra poliesportiva'],['jardins5','Skate park'],['jardins6','Academia ao ar livre']]},
-{id:'hidrolandia',n:'Estudos em Hidrolândia',city:'Hidrolândia',uf:'GO',lat:-16.962,lon:-49.228,cat:'p',big:1,
- sum:'Cinco estudos conceituais de parcelamento para áreas diferentes no município, com lazer, áreas verdes e quadro de áreas.',
- img:[['hid5','Estudo com imagem de satélite',1],['hid1','Estudo conceitual',1],['hid4','Estudo conceitual',1],['hid2','Estudo sobre imagem aérea',1],['hid3','Estudo conceitual: área para reforma',1]]},
-{id:'goianesia',n:'Projeto Goianésia',city:'Goianésia',uf:'GO',lat:-15.317,lon:-49.118,cat:'p',big:1,sum:'Projeto urbanístico com praças de lazer distribuídas entre as quadras.',img:[['goianesia1','Implantação geral',1],['goianesia2','Praça de lazer',1],['goianesia3','Praça de lazer',1]]},
-{id:'chapada',n:'Projeto Chapada dos Veadeiros',city:'Chapada dos Veadeiros',uf:'GO',lat:-14.131,lon:-47.51,cat:'p',sum:'Projeto urbanístico com o lazer no centro do desenho, envolvido pela mata.',img:[['chapada','Implantação sobre imagem aérea',1]]},
-{id:'pirenopolis',n:'Projeto Pirenópolis',city:'Pirenópolis',uf:'GO',lat:-15.88,lon:-48.99,cat:'p',sum:'Estudo conceitual de parcelamento com usos residenciais, comerciais e de lazer.',img:[['pirenopolis','Estudo conceitual',1]]},
-{id:'porangatu',n:'Projeto Porangatu',city:'Porangatu',uf:'GO',lat:-13.44,lon:-49.149,cat:'p',sum:'Estudo conceitual de loteamento com parque linear.',img:[['porangatu','Estudo conceitual',1]]},
-{id:'vila-pedroso',n:'Projeto Vila Pedroso',city:'Goiânia',uf:'GO',lat:-16.64,lon:-49.18,cat:'p',sum:'Estudo de área com tipologias de lotes diferentes e via-parque.',img:[['pedroso','Estudo de área',1]]},
-{id:'jatai',n:'Projeto Jataí',city:'Jataí',uf:'GO',lat:-17.881,lon:-51.714,cat:'p',sum:'Estudo conceitual de loteamento com área de preservação.',img:[['jatai','Estudo conceitual',1]]},
-{id:'porto-seguro',n:'Porto Seguro II',city:'Senador Canedo',uf:'GO',lat:-16.73,lon:-49.06,cat:'p',sum:'Projeto de praça residencial: pista de caminhada, playground, quadra, estares e área de preservação.',img:[['portoseguro1','Praça residencial',1],['portoseguro2','Praça residencial: detalhamento',1]]},
-{id:'montes-claros',n:'Projeto Montes Claros de Goiás',city:'Montes Claros de Goiás',uf:'GO',lat:-16.106,lon:-51.397,cat:'p',sum:'Estudo de viabilidade e masterplan às margens do rio.',cred:'Elaborado durante permanência da profissional no escritório Carto Arquitetura.',img:[['montesclaros1','Masterplan',1],['montesclaros2','Portaria']]},
-{id:'claudia',n:'Projeto Cláudia',city:'Cláudia',uf:'MT',lat:-11.507,lon:-54.883,cat:'p',sum:'Estudo de viabilidade e masterplan com lago e áreas de convivência.',cred:'Elaborado durante permanência da profissional no escritório Carto Arquitetura.',img:[['claudia','Masterplan']]},
-{id:'bela-vista-multiuso',n:'Projeto Bela Vista de Goiás',city:'Bela Vista de Goiás',uf:'GO',lat:-16.94,lon:-48.98,cat:'p',sum:'Masterplan multiuso.',cred:'Elaborado durante permanência da profissional no escritório Carto Arquitetura.',img:[]}
-];
-const AP=[
-['Parque Municipal Hugo de Morais','Parque','Goiânia',2014,-16.66,-49.27],['Alice Barbosa I','Loteamento aberto','Goiânia',2015,-16.62,-49.22],['Luzia Monteiro','Loteamento aberto','Goiânia',2016,-16.73,-49.31],['Portal do Lago','Loteamento aberto','Morrinhos',2017,-17.731,-49.101],['Estância do Bosque','Condomínio de chácaras','Santo Antônio de Goiás',2017,-16.482,-49.309],['São José I','Loteamento aberto','Goiânia',2017,-16.6,-49.28],['San Marino','Loteamento aberto','Goiânia',2017,-16.7,-49.21],['Portal das Cachoeiras','Condomínio de lotes','Goiânia',2023,-16.58,-49.25],['Viver Iporá','Casas seriadas','Iporá',2022,-16.442,-51.118],['Vila Pai Eterno','Casas seriadas','Trindade',2023,-16.67,-49.47],['Condomínio Veredas da Serra','Casas seriadas','Aparecida de Goiânia',2024,-16.823,-49.244],['Porto Seguro II','Loteamento aberto','Senador Canedo',2026,-16.72,-49.08],['Nativ','Condomínio de lotes','Senador Canedo',2026,-16.69,-49.1],['La Vie d’Or','Condomínio de lotes','Senador Canedo',2026,-16.7,-49.06],['Raio de Sol','Loteamento aberto','Senador Canedo',2026,-16.74,-49.1]
-].map(a=>({n:a[0],tipo:a[1],city:a[2],y:a[3],lat:a[4],lon:a[5]}));
-const HERO=[
-['aldeia1','Aldeia do Vale Pirenópolis','Projeto de Andrea Accioly · conceituação e placemaking Ávora','aldeia-do-vale'],
-['portal1','Portal do Sol Noronha','Senador Canedo (GO) · com o time da Rizzo','portal-do-sol'],
-['jardins1','Jardins do Cerrado','Trindade (GO) · projeto urbanístico','jardins-do-cerrado'],
-['granlago1','Gran Lago','Bela Vista de Goiás (GO) · inteligência de produto','gran-lago'],
-['verde1','Bairro Parque Verde Vida','Rio Verde (GO) · o primeiro Bairro Parque do Centro-Oeste','verde-vida']
-];
-const SV={
-c:{t:'Concepção',s:'Onde o produto ganha vocação, conceito e desejo, antes de qualquer traço.',img:['aldeia2','Aldeia do Vale Pirenópolis. Projeto de Andrea Accioly.'],k:'Consultoria / Projeto',items:[['Análise vocacional de área','Leitura do território, do entorno e do mercado para descobrir o que a área pode e deve ser.'],['Estudo conceitual e programa de necessidades','Define o que o empreendimento precisa ter e quais potencialidades pode explorar.'],['Conceituação criativa e temática','O conceito e a narrativa da experiência do usuário, que guiam projeto e marca.'],['Pesquisa de fluxos e antropologia urbana','Como as pessoas vão chegar, circular, se encontrar e viver no lugar.'],['Estudo de placemaking e atividades','Programa de áreas comuns, usos e atividades que dão vida ao empreendimento.'],['Estratégia de marca e place branding','Nome, posicionamento e identidade do lugar, alinhados ao conceito.'],['Análise e estudo de vendabilidade','Produto, mix de lotes e diferenciais testados contra o mercado antes do lançamento.']]},
-d:{t:'Desenvolvimento',s:'O conceito vira projeto, com eficiência de parcelamento e qualidade de lugar.',img:['jardins-plan-t','Jardins do Cerrado, Trindade (GO): implantação.'],k:'Projeto',items:[['Masterplan de bairros planejados','Estrutura, usos e fases de bairros inteiros.'],['Condomínio horizontal','Lotes, vias e áreas comuns do condomínio.'],['Loteamento','Parcelamento eficiente e áreas públicas.'],['Arquitetura paisagística','Paisagismo que valoriza e dá identidade.'],['Lugares de uso público','Praças, parques e espaços de convivência.'],['Vertical popular','Implantação de Minha Casa, Minha Vida.'],['Equipamentos urbanos','Estruturas de apoio e lazer do lugar.'],['Gentileza urbana','Intervenções que qualificam a rua.'],['Mobiliário urbano e monumentos','Peças que marcam e identificam o lugar.']]},
-a:{t:'Gestão de aprovação',s:'Segurança técnica e legal para tirar o empreendimento do papel.',img:['portaldolago','Portal do Lago, Morrinhos (GO), aprovado em 2017.'],items:[['Viabilidade técnica e adequação','Topografia, legislação e infraestrutura: o que é possível fazer na área.','Estudo / Projeto'],['Viabilidade financeira e adequação','Custos, receitas e cenários para validar o negócio antes do projeto.','Estudo / Projeto'],['Adequação legal e legalização','Ajuste do projeto às exigências urbanísticas, ambientais e municipais.','Estudo / Projeto'],['Trâmite de aprovação','Condução do processo junto à prefeitura e aos demais órgãos até a aprovação.','Operacional'],['Trâmite de registro','Registro em cartório para que o empreendimento possa ser comercializado.','Operacional'],['Adequação a protocolos ESG','Soluções e documentação para sustentabilidade e metas ESG.','Estudo / Projeto'],['Apresentação para funding','Material técnico e comercial para rodadas de negócio e captação.','Estudo / Projeto']]}
+(async()=>{
+const EDIT=new URLSearchParams(location.search).has('edit')&&parent!==window;
+let C=null;
+if(EDIT){try{C=JSON.parse(sessionStorage.getItem('avora-cms-draft'))}catch(e){}}
+if(!C){try{const r=await fetch('/api/content',{cache:'no-store'});if(r.ok)C=await r.json()}catch(e){}}
+if(!C){try{C=await (await fetch('content.json',{cache:'no-store'})).json()}catch(e){}}
+const D=C.data,CAT=D.cat,P=D.projects,AP=D.approvals,HERO=D.hero,SV=D.services,Q=D.wheel,U=D.ui,CONTACT=D.contact||{};
+const FULL=s=>/[\/.]/.test(s)?s:`img/${s}.webp`,THUMB=e=>e[3]||(/[\/.]/.test(e[0])?e[0]:`img/${e[0]}-t.webp`);
+/* ---------- STATIC TEXTS FROM CMS ---------- */
+const ALLOW=new Set(['EM','B','STRONG','I','BR','A','SPAN','SMALL','U']);
+const clean=h=>{const t=document.createElement('template');t.innerHTML=String(h??'');const w=n=>{for(const c of [...n.childNodes]){if(c.nodeType===8){c.remove();continue}if(c.nodeType!==1)continue;w(c);if(!ALLOW.has(c.tagName)){c.replaceWith(...c.childNodes);continue}for(const a of [...c.attributes]){if(!(c.tagName==='A'&&a.name==='href'&&/^(https?:|mailto:|tel:|#)/i.test(a.value)))c.removeAttribute(a.name)}}};w(t.content);return t.innerHTML};
+const applyStatic=()=>{
+ document.querySelectorAll('[data-k]').forEach(el=>{const v=C.text[el.dataset.k];if(v!=null)el.innerHTML=clean(v)});
+ document.querySelectorAll('[data-ka]').forEach(el=>el.dataset.ka.split(' ').forEach(p=>{const i=p.indexOf(':'),a=p.slice(0,i),k=p.slice(i+1),v=C.attr[k];if(v!=null)el.setAttribute(a,v)}));
+ document.querySelectorAll('[data-ki]').forEach(el=>{const v=C.img[el.dataset.ki];if(v)el.src=v});
+ if(C.text['meta-title'])document.title=C.text['meta-title'].replace(/<[^>]*>/g,'');
+ const md=document.querySelector('meta[name=description]');if(md&&C.text['meta-desc'])md.content=C.text['meta-desc'].replace(/<[^>]*>/g,'');
 };
-const Q=[
-{n:'Sociabilidade',c:'#C3C67C',t:'#26301F',d:'Lugares onde as pessoas se encontram, reconhecem vizinhos e sentem orgulho de pertencer.',q:['Acolhedor','Interativo','Amigável','Orgulho','Comunitário','Cooperativo','Zelo','Diverso'],m:['Vida na rua','Uso noturno','Trabalho voluntário','Redes sociais','Mulheres, crianças e idosos']},
-{n:'Usos e atividades',c:'#9FA765',t:'#1E261A',d:'Motivos para ir e ficar: atividades ao longo do dia, para todas as idades.',q:['Divertido','Ativo','Vital','Especial','Autêntico','Útil','Local','Festivo','Sustentável'],m:['Negócios locais','Uso do solo','Valor dos imóveis','Valor dos aluguéis','Vendas do comércio']},
-{n:'Conforto e imagem',c:'#677761',t:'#EEEFC6',d:'Segurança, sombra, limpeza e beleza: a primeira impressão que convida a ficar.',q:['Seguro','Limpo','Verde','Caminhável','Convidativo','Espiritual','Charmoso','Atraente','Histórico'],m:['Índices de crimes','Saneamento','Estado dos prédios','Dados ambientais']},
-{n:'Acessos e conexões',c:'#7A6C45',t:'#EEEFC6',d:'Chegar com facilidade, entender o caminho e circular a pé com continuidade.',q:['Acessível','Conveniente','Caminhável','Legível','Conectado','Próximo','Contínuo'],m:['Uso de vagas','Fluxo de pedestres','Uso do transporte público','Divisão modal','Dados de tráfego']}
-];
-
+applyStatic();document.documentElement.classList.remove('wait');
 /* ---------- HELPERS ---------- */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -765,7 +694,7 @@ const secObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$
 
 /* ---------- HERO ---------- */
 const slides=$('#slides'),dots=$('#dots'),credit=$('#credit');
-slides.innerHTML=HERO.map((h,i)=>`<figure class="${i?'':'on'}"><img src="img/${h[0]}.webp" alt="${esc(h[1])}" ${i?'loading="lazy"':'fetchpriority="high"'}></figure>`).join('');
+slides.innerHTML=HERO.map((h,i)=>`<figure class="${i?'':'on'}"><img src="${FULL(h[0])}" alt="${esc(h[1])}" ${i?'loading="lazy"':'fetchpriority="high"'}></figure>`).join('');
 dots.innerHTML=HERO.map((h,i)=>`<button type="button" aria-current="${!i}" data-i="${i}">${esc(h[1])}<i></i></button>`).join('');
 let hi=0,ht;
 const show=i=>{hi=(i+HERO.length)%HERO.length;$$('#slides figure').forEach((f,k)=>f.classList.toggle('on',k===hi));$$('#dots button').forEach((b,k)=>{b.setAttribute('aria-current',k===hi);if(k===hi){const x=b.querySelector('i');x.style.transition='none';x.style.width='0';x.offsetWidth;x.style.transition='';x.style.width=''}});credit.textContent=HERO[hi][2];};
@@ -777,14 +706,14 @@ show(0);play();
 
 /* ---------- FACTS ---------- */
 const ufs=new Set([...P.map(p=>p.uf)]);
-$('#facts').innerHTML=[[P.length,'projetos no portfólio'],[AP.length,'empreendimentos aprovados'],[ufs.size,'estados com projetos']].map(f=>`<div><b data-n="${f[0]}">${f[0]}</b><span>${f[1]}</span></div>`).join('');
+$('#facts').innerHTML=[[P.length,U.facts1],[AP.length,U.facts2],[ufs.size,U.facts3]].map(f=>`<div><b data-n="${f[0]}">${f[0]}</b><span>${f[1]}</span></div>`).join('');
 
 /* ---------- SERVICES ---------- */
 const tabs=$('#tabs'),panel=$('#svc-panel');
-tabs.innerHTML=Object.entries(SV).map(([k,s],i)=>`<button role="tab" id="tab-${k}" aria-controls="svc-panel" aria-selected="${!i}" tabindex="${i?-1:0}" data-k="${k}">${s.t}<small>${s.items.length} serviços</small></button>`).join('');
-const renderSv=k=>{const s=SV[k];panel.setAttribute('aria-labelledby','tab-'+k);panel.innerHTML=`<div class="panel"><div class="intro"><h3>${s.t}</h3><p>${s.s}</p><figure><img src="img/${s.img[0]}.webp" alt="" loading="lazy"></figure><figcaption>${s.img[1]}</figcaption></div><div class="svcs">${s.items.map(it=>`<article class="svc"><h4>${it[0]}</h4><p>${it[1]}</p><span>${it[2]||s.k}</span></article>`).join('')}</div></div>`;
+tabs.innerHTML=Object.entries(SV).map(([k,s],i)=>`<button role="tab" id="tab-${k}" aria-controls="svc-panel" aria-selected="${!i}" tabindex="${i?-1:0}" data-x="${k}">${s.t}<small>${s.items.length} ${U.svcCount}</small></button>`).join('');
+const renderSv=k=>{const s=SV[k];panel.setAttribute('aria-labelledby','tab-'+k);panel.innerHTML=`<div class="panel"><div class="intro"><h3>${s.t}</h3><p>${s.s}</p><figure><img src="${FULL(s.img[0])}" alt="" loading="lazy"></figure><figcaption>${s.img[1]}</figcaption></div><div class="svcs">${s.items.map(it=>`<article class="svc"><h4>${it[0]}</h4><p>${it[1]}</p><span>${it[2]||s.k}</span></article>`).join('')}</div></div>`;
  if(!RM)panel.querySelectorAll('.svc').forEach((c,i)=>c.animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'none'}],{duration:500,delay:i*45,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}))};
-const selTab=b=>{$$('#tabs button').forEach(x=>{x.setAttribute('aria-selected',x===b);x.tabIndex=x===b?0:-1});renderSv(b.dataset.k)};
+const selTab=b=>{$$('#tabs button').forEach(x=>{x.setAttribute('aria-selected',x===b);x.tabIndex=x===b?0:-1});renderSv(b.dataset.x)};
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)selTab(b)});
 tabs.addEventListener('keydown',e=>{const bs=$$('#tabs button'),i=bs.indexOf(document.activeElement);if(i<0)return;let j=null;if(e.key==='ArrowRight')j=(i+1)%bs.length;if(e.key==='ArrowLeft')j=(i-1+bs.length)%bs.length;if(j!==null){e.preventDefault();bs[j].focus();selTab(bs[j])}});
 renderSv('c');
@@ -811,12 +740,12 @@ const wheel=$('#wheel'),pmD=$('#pm-detail'),qB=$('#q-btns');
   q.q.forEach((w,k)=>{const a=a0+(k+.5)*(a1-a0)/q.q.length,deg=a*180/Math.PI,left=Math.cos(a)<0,[x,y]=pt((r1+r2)/2+2,a);s+=`<text x="${x}" y="${y}" font-size="11" fill="${i<2?'#1E261A':'#EEEFC6'}" text-anchor="middle" dominant-baseline="middle" transform="rotate(${left?deg+180:deg} ${x} ${y})">${w}</text>`});
   q.m.forEach((w,k)=>{const a=a0+(k+.5)*(a1-a0)/q.m.length,deg=a*180/Math.PI,left=Math.cos(a)<0,[x,y]=pt((r2+r3)/2+2,a),ww=w.length>18?w.replace(/^(.{0,18})\s(.*)$/,'$1|$2').split('|'):[w];s+=`<text x="${x}" y="${y}" font-size="10" fill="#EEEFC6" text-anchor="middle" dominant-baseline="middle" transform="rotate(${left?deg+180:deg} ${x} ${y})">${ww.map((l,j)=>`<tspan x="${x}" dy="${j?11:(ww.length>1?-5:0)}">${l}</tspan>`).join('')}</text>`});
   s+=`</g>`});
- s+=`<circle cx="300" cy="300" r="${r0-2}" fill="#EEEFC6"/><text x="300" y="296" text-anchor="middle" font-size="26" font-family="Instrument Serif" font-style="italic" fill="#2F3B28">Lugar</text><text x="300" y="320" text-anchor="middle" font-size="10.5" fill="#56624C">o que faz um</text><text x="300" y="333" text-anchor="middle" font-size="10.5" fill="#56624C">grande lugar?</text></svg>`;
+ s+=`<circle cx="300" cy="300" r="${r0-2}" fill="#EEEFC6"/><text x="300" y="296" text-anchor="middle" font-size="26" font-family="Instrument Serif" font-style="italic" fill="#2F3B28">${esc(U.wheelCenter)}</text><text x="300" y="320" text-anchor="middle" font-size="10.5" fill="#56624C">${esc(U.wheelSub1)}</text><text x="300" y="333" text-anchor="middle" font-size="10.5" fill="#56624C">${esc(U.wheelSub2)}</text></svg>`;
  wheel.innerHTML=s;}
 qB.innerHTML=Q.map((q,i)=>`<button class="chip" type="button" aria-pressed="false" data-i="${i}">${q.n}</button>`).join('');
 let qi=-1;
 const selQ=i=>{qi=qi===i?-1:i;wheel.classList.toggle('sel',qi>=0);$$('#wheel .q').forEach((g,k)=>g.classList.toggle('on',k===qi));$$('#q-btns button').forEach((b,k)=>b.setAttribute('aria-pressed',k===qi));
- if(qi<0){pmD.innerHTML='';return}const q=Q[qi];pmD.innerHTML=`<h3 style="margin-top:28px">${q.n}</h3><p class="q-desc">${q.d}</p><h4>Qualidades que as pessoas percebem</h4><div class="tags">${q.q.map(t=>`<span>${t}</span>`).join('')}</div><h4>Indicadores que medem</h4><div class="tags">${q.m.map(t=>`<span>${t}</span>`).join('')}</div>`};
+ if(qi<0){pmD.innerHTML='';return}const q=Q[qi];pmD.innerHTML=`<h3 style="margin-top:28px">${q.n}</h3><p class="q-desc">${q.d}</p><h4>${U.qualities}</h4><div class="tags">${q.q.map(t=>`<span>${t}</span>`).join('')}</div><h4>${U.indicators}</h4><div class="tags">${q.m.map(t=>`<span>${t}</span>`).join('')}</div>`};
 wheel.addEventListener('click',e=>{const g=e.target.closest('.q');if(g)selQ(+g.dataset.i)});
 wheel.addEventListener('keydown',e=>{const g=e.target.closest('.q');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();selQ(+g.dataset.i)}});
 qB.addEventListener('click',e=>{const b=e.target.closest('button');if(b)selQ(+b.dataset.i)});
@@ -830,11 +759,11 @@ const miniSvg=p=>{if(!MAP)return'';const[x,y]=proj(p.lon,p.lat);const goB=p.uf==
 
 /* ---------- PROJECT GRID ---------- */
 const grid=$('#grid'),filt=$('#filters');
-const FL=[['all','Todos',P.length],['c',CAT.c,P.filter(p=>p.cat==='c').length],['p',CAT.p,P.filter(p=>p.cat==='p').length],['d',CAT.d,P.filter(p=>p.dev).length]];
+const FL=[['all',U.filterAll,P.length],['c',CAT.c,P.filter(p=>p.cat==='c').length],['p',CAT.p,P.filter(p=>p.cat==='p').length],['d',CAT.d,P.filter(p=>p.dev).length]];
 filt.innerHTML=FL.map((f,i)=>`<button class="chip" type="button" aria-pressed="${!i}" data-f="${f[0]}">${f[1]}<b>${f[2]}</b></button>`).join('');
 const order=[...P].sort((a,b)=>(b.img.length?1:0)-(a.img.length?1:0));
 const renderGrid=()=>{grid.innerHTML=order.map(p=>{const im=p.img[0];const plan=isPlan(p,0);
- return`<button class="card${p.big?' big':''}" type="button" data-id="${p.id}" data-c="${p.cat}" data-d="${p.dev?1:0}" aria-label="Abrir ${esc(p.n)}, ${esc(p.city)}"><div class="ph">${im?`<img class="${plan?'plan':''}" src="img/${im[0]}-t.webp" alt="" loading="lazy">`:`<div class="mini">${miniSvg(p)}</div>`}<div class="n"><span>${p.cat==='c'?'Conceituação e placemaking':'Projeto urbanístico'}</span>${p.dev?'<span class="dev">Em desenvolvimento</span>':''}</div></div><div class="tx"><h3>${esc(p.n)}</h3><span class="city">${esc(p.city)} (${p.uf})${p.partner?' · '+esc(p.partner):''}</span><span class="more">${p.img.length?(p.img.length>1?`Ver ${p.img.length} imagens`:'Ver imagem'):'Ver detalhes'}<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></div></button>`}).join('');applyF()};
+ return`<button class="card${p.big?' big':''}" type="button" data-id="${p.id}" data-c="${p.cat}" data-d="${p.dev?1:0}" aria-label="${esc(U.open)} ${esc(p.n)}, ${esc(p.city)}"><div class="ph">${im?`<img class="${plan?'plan':''}" src="${THUMB(im)}" alt="" loading="lazy">`:`<div class="mini">${miniSvg(p)}</div>`}<div class="n"><span>${esc(CAT[p.cat])}</span>${p.dev?'<span class="dev">${esc(U.devBadge)}</span>':''}</div></div><div class="tx"><h3>${esc(p.n)}</h3><span class="city">${esc(p.city)} (${p.uf})${p.partner?' · '+esc(p.partner):''}</span><span class="more">${p.img.length?(p.img.length>1?U.seeImgs.replace('{n}',p.img.length):U.seeImg):U.seeDetails}<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></div></button>`}).join('');applyF()};
 let fcur='all';
 const applyF=()=>$$('#grid .card').forEach(c=>{c.hidden=!(fcur==='all'||(fcur==='d'?c.dataset.d==='1':c.dataset.c===fcur))});
 filt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fcur=b.dataset.f;$$('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
@@ -842,7 +771,7 @@ filt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
  if(!RM)$$('#grid .card:not([hidden])').forEach((c,i)=>c.animate([{opacity:0,transform:'translateY(18px) scale(.98)'},{opacity:1,transform:'none'}],{duration:450,delay:i*30,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'}))});
 grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openP(c.dataset.id)});
 renderGrid();
-addEventListener('claude:export',e=>e.detail.setRows('#grid',P.map(p=>({Projeto:p.n,Local:`${p.city} (${p.uf})`,Categoria:CAT[p.cat]+(p.dev?' · em desenvolvimento':''),Parceiro:p.partner||'',Resumo:p.sum||'',Créditos:p.cred||''}))));
+addEventListener('claude:export',e=>e.detail.setRows('#grid',P.map(p=>({Projeto:p.n,Local:`${p.city} (${p.uf})`,Categoria:CAT[p.cat]+(p.dev?' · '+U.devSuffix:''),Parceiro:p.partner||'',Resumo:p.sum||'',Créditos:p.cred||''}))));
 
 /* ---------- APPROVALS ---------- */
 $('#aptbl tbody').innerHTML=[...AP].sort((a,b)=>a.y-b.y).map(a=>`<tr><td>${esc(a.n)}</td><td>${esc(a.tipo)}</td><td>${esc(a.city)}, GO</td><td>${a.y}</td></tr>`).join('');
@@ -851,19 +780,19 @@ $('#aptbl tbody').innerHTML=[...AP].sort((a,b)=>a.y-b.y).map(a=>`<tr><td>${esc(a
 
 /* ---------- MAP ---------- */
 const msvg=$('#msvg'),mapEl=$('#map'),tip=$('#tip');
-const VIEWS=[['Brasil',[0,0,4200,4100]],['Goiás',[1975,1760,860,840]],['Grande Goiânia',[2385,2195,150,146]]];
+const VIEWS=[[U.mapViews[0],[0,0,4200,4100]],[U.mapViews[1],[1975,1760,860,840]],[U.mapViews[2],[2385,2195,150,146]]];
 let vb=[1975,1760,860,840];
-const PINS=[...P.map(p=>({k:p.cat==='c'?'c1':'c2',p,n:p.n,sub:`${p.city} (${p.uf})`,info:CAT[p.cat]+(p.dev?' · em desenvolvimento':''),lat:p.lat,lon:p.lon})),...AP.map(a=>({k:'c3',a,n:a.n,sub:`${a.city} (GO)`,info:`${a.tipo} · aprovado em ${a.y}`,lat:a.lat,lon:a.lon}))];
-const LG=[['c1','Conceituação e placemaking','#C3C67C'],['c2','Projetos urbanísticos','#EEEFC6'],['c3','Empreendimentos aprovados','#D79E5A']];
+const PINS=[...P.map(p=>({k:p.cat==='c'?'c1':'c2',p,n:p.n,sub:`${p.city} (${p.uf})`,info:CAT[p.cat]+(p.dev?' · '+U.devSuffix:''),lat:p.lat,lon:p.lon})),...AP.map(a=>({k:'c3',a,n:a.n,sub:`${a.city} (GO)`,info:`${a.tipo} · ${U.approvedIn} ${a.y}`,lat:a.lat,lon:a.lon}))];
+const LG=[['c1',U.legend1,'#C3C67C'],['c2',U.legend2,'#EEEFC6'],['c3',U.legend3,'#D79E5A']];
 const on={c1:true,c2:true,c3:true};
-$('#legend').innerHTML=LG.map(l=>`<button type="button" aria-pressed="true" data-k="${l[0]}"><i style="background:${l[2]}"></i>${l[1]}<b>${PINS.filter(p=>p.k===l[0]).length}</b></button>`).join('');
+$('#legend').innerHTML=LG.map(l=>`<button type="button" aria-pressed="true" data-x="${l[0]}"><i style="background:${l[2]}"></i>${l[1]}<b>${PINS.filter(p=>p.k===l[0]).length}</b></button>`).join('');
 $('#views').innerHTML=VIEWS.map((v,i)=>`<button type="button" aria-pressed="${i===1}" data-i="${i}">${v[0]}</button>`).join('');
 const setVB=()=>{msvg.setAttribute('viewBox',vb.join(' '));const s=vb[2]/mapEl.clientWidth;$$('#mpins .pin').forEach(g=>{g.querySelector('.d').setAttribute('r',7*s);g.querySelector('.halo').setAttribute('r',7*s);g.querySelector('.hit').setAttribute('r',16*s)});$('#mmun').style.opacity=vb[2]<1500?1:0};
 let anim;
 const goVB=(t)=>{cancelAnimationFrame(anim);const f=[...vb],d=RM?1:650,t0=performance.now();const step=now=>{const k=Math.min(1,(now-t0)/d),e=1-(1-k)**3;vb=f.map((v,i)=>v+(t[i]-v)*e);setVB();if(k<1)anim=requestAnimationFrame(step)};anim=requestAnimationFrame(step)};
 const fitAspect=t=>{const ar=mapEl.clientWidth/mapEl.clientHeight;let[x,y,w,h]=t;if(w/h<ar){const nw=h*ar;x-=(nw-w)/2;w=nw}else{const nh=w/ar;y-=(nh-h)/2;h=nh}return[x,y,w,h]};
 $('#views').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#views button').forEach(x=>x.setAttribute('aria-pressed',x===b));goVB(fitAspect(VIEWS[+b.dataset.i][1]))});
-$('#legend').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;on[b.dataset.k]=!on[b.dataset.k];b.setAttribute('aria-pressed',on[b.dataset.k]);$$('#mpins .pin').forEach(g=>g.classList.toggle('off',!on[g.dataset.k]));renderList()});
+$('#legend').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;on[b.dataset.x]=!on[b.dataset.x];b.setAttribute('aria-pressed',on[b.dataset.x]);$$('#mpins .pin').forEach(g=>g.classList.toggle('off',!on[g.dataset.x]));renderList()});
 const zoomAt=(f,cx,cy)=>{const[x,y,w,h]=vb;const nw=Math.min(4200,Math.max(60,w*f)),k=nw/w;vb=[cx-(cx-x)*k,cy-(cy-y)*k,nw,h*k];setVB();$$('#views button').forEach(x=>x.setAttribute('aria-pressed',false))};
 const toSvg=(ex,ey)=>{const r=mapEl.getBoundingClientRect();return[vb[0]+(ex-r.left)/r.width*vb[2],vb[1]+(ey-r.top)/r.height*vb[3]]};
 mapEl.addEventListener('wheel',e=>{e.preventDefault();const[cx,cy]=toSvg(e.clientX,e.clientY);zoomAt(e.deltaY>0?1.18:1/1.18,cx,cy)},{passive:false});
@@ -883,11 +812,11 @@ plist.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retu
 fetch('map.json').then(r=>r.json()).then(m=>{MAP=m;
  $('#mstates').innerHTML=m.states.map(s=>`<path class="st${s.uf==='GO'?' go':''}" d="${s.d}"><title>${esc(s.n)}</title></path>`).join('');
  $('#mmun').innerHTML=m.go.map(s=>`<path class="mu" d="${s.d}"><title>${esc(s.n)}</title></path>`).join('');
- $('#mpins').innerHTML=PINS.map((pn,i)=>{const[x,y]=proj(pn.lon,pn.lat);return`<g class="pin ${pn.k}" data-i="${i}" data-k="${pn.k}" transform="translate(${x} ${y})"><circle class="halo" r="7" style="animation-delay:${(i%7)*.37}s"/><circle class="hit" r="16" fill="transparent" stroke="none"/><circle class="d" r="7"/></g>`}).join('');
+ $('#mpins').innerHTML=PINS.map((pn,i)=>{const[x,y]=proj(pn.lon,pn.lat);return`<g class="pin ${pn.k}" data-i="${i}" data-x="${pn.k}" transform="translate(${x} ${y})"><circle class="halo" r="7" style="animation-delay:${(i%7)*.37}s"/><circle class="hit" r="16" fill="transparent" stroke="none"/><circle class="d" r="7"/></g>`}).join('');
  $$('#mpins .pin').forEach(g=>{g.addEventListener('pointerenter',()=>showTip(g,PINS[+g.dataset.i]));g.addEventListener('pointerleave',()=>tip.classList.remove('on'))});
  vb=fitAspect(VIEWS[1][1]);setVB();renderList();
  $$('#grid .mini').forEach(el=>{const p=byId(el.closest('.card').dataset.id);el.innerHTML=miniSvg(p)});
-}).catch(()=>{mapEl.insertAdjacentHTML('beforeend','<p style="position:absolute;inset:auto 0 40% 0;text-align:center">Não foi possível carregar o mapa.</p>')});
+}).catch(()=>{mapEl.insertAdjacentHTML('beforeend','<p style="position:absolute;inset:auto 0 40% 0;text-align:center">'+esc(U.mapFail)+'</p>')});
 new ResizeObserver(()=>{if(MAP)setVB()}).observe(mapEl);
 
 /* ---------- VIEWER ---------- */
@@ -899,19 +828,19 @@ const clampT=()=>{const w=stage.clientWidth,h=stage.clientHeight,iw=vimg.natural
 const zoomV=(f,cx,cy)=>{const ns=Math.min(fitS*8,Math.max(fitS,T.s*f)),k=ns/T.s;T.x=cx-(cx-T.x)*k;T.y=cy-(cy-T.y)*k;T.s=ns;clampT();apply()};
 const animZoom=(to,cx,cy)=>{if(RM){zoomV(to/T.s,cx,cy);return}const from=T.s,t0=performance.now();const st=n=>{const k=Math.min(1,(n-t0)/260),e=1-(1-k)**3;zoomV((from+(to-from)*e)/T.s,cx,cy);if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
 const loadImg=i=>{ii=i;const im=cur.img[i];vload.style.display='grid';vimg.style.opacity=0;vimg.className=isPlan(cur,i)?'plan':'';vimg.alt=im[1]+' · '+cur.n;
- vimg.onload=()=>{vload.style.display='none';fit();vimg.style.transition='opacity .35s';vimg.style.opacity=1};vimg.src=`img/${im[0]}.webp`;
+ vimg.onload=()=>{vload.style.display='none';fit();vimg.style.transition='opacity .35s';vimg.style.opacity=1};vimg.src=FULL(im[0]);
  $$('#thumbs button').forEach((b,k)=>{b.setAttribute('aria-current',k===i);if(k===i)b.scrollIntoView({block:'nearest',inline:'nearest'})});
- $('#vprev').disabled=i===0;$('#vnext').disabled=i===cur.img.length-1;const cap=$('#vcap');if(cap)cap.textContent=`${im[1]} · ${i+1} de ${cur.img.length}`;
- hint.textContent=isPlan(cur,i)?'Planta: use a roda do mouse, pinça ou duplo clique para ampliar':'Duplo clique ou pinça para ampliar';hint.classList.remove('off');clearTimeout(hint.t);hint.t=setTimeout(()=>hint.classList.add('off'),2800)};
+ $('#vprev').disabled=i===0;$('#vnext').disabled=i===cur.img.length-1;const cap=$('#vcap');if(cap)cap.textContent=`${im[1]} · ${i+1} ${U.of} ${cur.img.length}`;
+ hint.textContent=isPlan(cur,i)?U.hintPlan:U.hintPhoto;hint.classList.remove('off');clearTimeout(hint.t);hint.t=setTimeout(()=>hint.classList.add('off'),2800)};
 const openP=id=>{const p=byId(id);if(!p)return;cur=p;lastFocus=document.activeElement;
  const has=p.img.length>0;stage.style.display=has?'':'none';thumbs.style.display=has&&p.img.length>1?'':'none';V.style.gridTemplateColumns=has?'':'1fr';
- thumbs.innerHTML=p.img.map((m,k)=>`<button type="button" data-k="${k}" aria-label="${esc(m[1])}"><img src="img/${m[0]}-t.webp" alt="" loading="lazy" ${m[2]?'style="object-fit:contain;background:#fff"':''}></button>`).join('');
- vinfo.innerHTML=`<button class="x" id="vclose" aria-label="Fechar">×</button><div class="cat">${CAT[p.cat]}${p.dev?' · em desenvolvimento':''}</div><h3 id="v-title">${esc(p.n)}</h3><div class="city">${esc(p.city)} (${p.uf})${p.partner?' · '+esc(p.partner):''}</div>${has?'<div class="cap" id="vcap"></div>':''}<p>${esc(p.sum||'')}</p>${p.res?`<h4>Resultado</h4><p style="margin:0">${esc(p.res)}</p>`:''}${p.steps?`<h4>Como fizemos</h4><ol>${p.steps.map(s=>`<li><b>${esc(s[0])}</b>${esc(s[1])}</li>`).join('')}</ol>`:''}${p.lazer?`<h4>Itens de lazer e convivência · ${p.lazer.length}</h4><div class="tags">${p.lazer.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:''}<div class="vmap">${MAP?`<div style="background:#2A3524;border-radius:16px;padding:10px;aspect-ratio:1.2;display:grid;place-items:center">${miniSvg(p)}</div>`:''}</div>${p.cred?`<p class="cred">${esc(p.cred)}</p>`:''}`;
+ thumbs.innerHTML=p.img.map((m,k)=>`<button type="button" data-x="${k}" aria-label="${esc(m[1])}"><img src="${THUMB(m)}" alt="" loading="lazy" ${m[2]?'style="object-fit:contain;background:#fff"':''}></button>`).join('');
+ vinfo.innerHTML=`<button class="x" id="vclose" aria-label="Fechar">×</button><div class="cat">${CAT[p.cat]}${p.dev?' · '+U.devSuffix:''}</div><h3 id="v-title">${esc(p.n)}</h3><div class="city">${esc(p.city)} (${p.uf})${p.partner?' · '+esc(p.partner):''}</div>${has?'<div class="cap" id="vcap"></div>':''}<p>${esc(p.sum||'')}</p>${p.res?`<h4>${esc(U.result)}</h4><p style="margin:0">${esc(p.res)}</p>`:''}${p.steps?`<h4>${esc(U.how)}</h4><ol>${p.steps.map(s=>`<li><b>${esc(s[0])}</b>${esc(s[1])}</li>`).join('')}</ol>`:''}${p.lazer?`<h4>${esc(U.lazer)} · ${p.lazer.length}</h4><div class="tags">${p.lazer.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:''}<div class="vmap">${MAP?`<div style="background:#2A3524;border-radius:16px;padding:10px;aspect-ratio:1.2;display:grid;place-items:center">${miniSvg(p)}</div>`:''}</div>${p.cred?`<p class="cred">${esc(p.cred)}</p>`:''}`;
  $('#vclose').onclick=closeV;
  V.classList.add('on');document.body.style.overflow='hidden';if(location.hash!=='#'+p.id)history.replaceState(null,'','#'+p.id);
  if(has)loadImg(0);$('#vclose').focus()};
 const closeV=()=>{V.classList.remove('on');document.body.style.overflow='';if(location.hash)history.replaceState(null,'',location.pathname+location.search);if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});lastFocus&&lastFocus.focus&&lastFocus.focus()};
-thumbs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)loadImg(+b.dataset.k)});
+thumbs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)loadImg(+b.dataset.x)});
 $('#vprev').onclick=()=>ii>0&&loadImg(ii-1);$('#vnext').onclick=()=>ii<cur.img.length-1&&loadImg(ii+1);
 $('#vin').onclick=()=>animZoom(Math.min(fitS*8,T.s*1.6),stage.clientWidth/2,stage.clientHeight/2);
 $('#vout').onclick=()=>animZoom(Math.max(fitS,T.s/1.6),stage.clientWidth/2,stage.clientHeight/2);
@@ -936,19 +865,19 @@ const route=()=>{const h=location.hash.slice(1);if(byId(h))openP(h);else if(V.cl
 addEventListener('hashchange',route);route();
 
 /* ---------- CONTACT ---------- */
-const CONTACT={email:'',whatsapp:''};
+
 const form=$('#form'),done=$('#done'),out=$('#msg-out');
 form.addEventListener('submit',e=>{e.preventDefault();const g=id=>$(id).value.trim();
  if(!g('#f-nome')||!/^\S+@\S+\.\S+$/.test(g('#f-email'))){(!g('#f-nome')?$('#f-nome'):$('#f-email')).focus();(!g('#f-nome')?$('#f-nome'):$('#f-email')).style.borderColor='#E8A07A';return}
- const tipo=form.querySelector('input[name=tipo]:checked').value;
- const txt=`Olá, Ávora! Sou ${g('#f-nome')}${g('#f-empresa')?' ('+g('#f-empresa')+')':''}.\nTipo de empreendimento: ${tipo}\n${g('#f-cidade')?'Cidade da área: '+g('#f-cidade')+'\n':''}${g('#f-area')?'Tamanho aproximado: '+g('#f-area')+'\n':''}${g('#f-msg')?'\n'+g('#f-msg')+'\n':''}\nContato: ${g('#f-email')}${g('#f-tel')?' · '+g('#f-tel'):''}`;
+ const tipo=form.querySelector('input[name=tipo]:checked').nextElementSibling.textContent.trim();
+ const txt=`${U.msgIntro} ${g('#f-nome')}${g('#f-empresa')?' ('+g('#f-empresa')+')':''}.\n${U.msgTipo}: ${tipo}\n${g('#f-cidade')?U.msgCidade+': '+g('#f-cidade')+'\n':''}${g('#f-area')?U.msgArea+': '+g('#f-area')+'\n':''}${g('#f-msg')?'\n'+g('#f-msg')+'\n':''}\n${U.msgContato}: ${g('#f-email')}${g('#f-tel')?' · '+g('#f-tel'):''}`;
  out.textContent=txt;const sl=$('#send-links');sl.innerHTML='';
- if(CONTACT.email)sl.insertAdjacentHTML('beforeend',`<a class="btn" href="mailto:${CONTACT.email}?subject=${encodeURIComponent('Novo projeto · '+tipo)}&body=${encodeURIComponent(txt)}">Enviar por e-mail (${esc(CONTACT.email)})</a>`);
- if(CONTACT.whatsapp)sl.insertAdjacentHTML('beforeend',`<a class="btn" href="https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>`);
+ if(CONTACT.email)sl.insertAdjacentHTML('beforeend',`<a class="btn" href="mailto:${CONTACT.email}?subject=${encodeURIComponent(U.msgSubject+' · '+tipo)}&body=${encodeURIComponent(txt)}">${esc(U.sendEmail)} (${esc(CONTACT.email)})</a>`);
+ if(CONTACT.whatsapp)sl.insertAdjacentHTML('beforeend',`<a class="btn" href="https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">${esc(U.sendWa)}</a>`);
  form.style.display='none';done.classList.add('on')});
 $$('#form input').forEach(i=>i.addEventListener('input',()=>i.style.borderColor=''));
 $('#again').onclick=()=>{done.classList.remove('on');form.style.display=''};
-$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(out.textContent);$('#copy').textContent='Copiada'}catch(e){const r=document.createRange();r.selectNodeContents(out);const s=getSelection();s.removeAllRanges();s.addRange(r);$('#copy').textContent='Selecionada: copie com Ctrl+C'}setTimeout(()=>$('#copy').textContent='Copiar mensagem',2600)};
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(out.textContent);$('#copy').textContent=U.copied}catch(e){const r=document.createRange();r.selectNodeContents(out);const s=getSelection();s.removeAllRanges();s.addRange(r);$('#copy').textContent=U.copySel}setTimeout(()=>$('#copy').textContent=U.copy,2600)};
 
 /* ---------- REVEAL ---------- */
 if(!RM){const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('out');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
@@ -957,7 +886,41 @@ const yo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 RM?$('#years').classList.remove('out'):yo.observe($('#years'));
 const vo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('out');vo.unobserve(e.target)}}),{threshold:.4});
 vo.observe($('#venn'));
+
+/* ---------- CMS EDIT MODE (só dentro do painel) ---------- */
+if(EDIT){
+ const st=document.createElement('style');
+ st.textContent=`[data-k]{outline:1.5px dashed transparent;outline-offset:3px;cursor:text;transition:outline-color .15s;border-radius:4px}[data-k]:hover{outline-color:#C3C67C}[data-k]:focus{outline:2px solid #C3C67C;background:rgba(195,198,124,.14)}[data-ki]{cursor:copy}[data-ki]:hover{outline:3px solid #C3C67C;outline-offset:-3px}.card,.svc,#aptbl tbody tr,#dots button,#wheel .q,#q-btns button{position:relative}.card::after,.svc::after{content:"Editar";position:absolute;right:10px;bottom:10px;font:600 12px var(--sans);background:#C3C67C;color:#26301F;padding:4px 10px;border-radius:999px;opacity:0;transition:.2s}.card:hover::after,.svc:hover::after{opacity:1}.rv.out{opacity:1!important;transform:none!important}`;
+ document.head.appendChild(st);
+ document.querySelectorAll('[data-k]').forEach(el=>{el.contentEditable='true';el.spellcheck=true});
+ const send=m=>parent.postMessage(Object.assign({cms:1},m),location.origin);
+ document.addEventListener('input',e=>{const el=e.target.closest&&e.target.closest('[data-k]');if(el)send({t:'text',k:el.dataset.k,v:el.innerHTML})},true);
+ document.addEventListener('paste',e=>{const el=e.target.closest&&e.target.closest('[data-k]');if(!el)return;e.preventDefault();document.execCommand('insertText',false,(e.clipboardData||window.clipboardData).getData('text/plain'))},true);
+ document.addEventListener('keydown',e=>{const el=e.target.closest&&e.target.closest('[data-k]');if(!el)return;if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();el.blur()}else if((e.ctrlKey||e.metaKey)&&/^[bi]$/i.test(e.key)){e.preventDefault();document.execCommand(e.key.toLowerCase()==='b'?'bold':'italic')}},true);
+ const open=(col,id)=>send({t:'open',col,id});
+ document.addEventListener('click',e=>{
+  const im=e.target.closest('[data-ki]');if(im){e.preventDefault();e.stopPropagation();send({t:'img',k:im.dataset.ki});return}
+  const k=e.target.closest('[data-k]');const a=e.target.closest('a');
+  if(k){e.preventDefault();return}
+  if(a&&a.getAttribute('href')&&!a.getAttribute('href').startsWith('#')){e.preventDefault();return}
+  const c=e.target.closest('.card');if(c){e.preventDefault();e.stopPropagation();open('projects',c.dataset.id);return}
+  if(e.target.closest('.svc')){e.stopPropagation();open('services',(document.querySelector('#tabs [aria-selected=true]')||{}).dataset?.x);return}
+  const tr=e.target.closest('#aptbl tbody tr');if(tr){open('approvals',[...tr.parentNode.children].indexOf(tr));return}
+  if(e.target.closest('#dots button')){e.preventDefault();e.stopPropagation();open('hero',+e.target.closest('#dots button').dataset.i);return}
+  if(e.target.closest('#wheel .q')||e.target.closest('#q-btns button'))open('wheel',null);
+  if(e.target.closest('#form button[type=submit]'))e.preventDefault();
+ },true);
+ addEventListener('message',e=>{if(e.origin!==location.origin||!e.data||!e.data.cms)return;const m=e.data;
+  if(m.t==='img-set'){document.querySelectorAll(`[data-ki="${CSS.escape(m.k)}"]`).forEach(el=>el.src=m.url)}
+  if(m.t==='text-set'){document.querySelectorAll(`[data-k="${CSS.escape(m.k)}"]`).forEach(el=>{if(document.activeElement!==el)el.innerHTML=clean(m.v)})}
+  if(m.t==='scroll'){const el=document.querySelector(m.sel);el&&el.scrollIntoView({block:'start'})}
+ });
+ try{const y=+sessionStorage.getItem('avora-cms-scroll');if(y)requestAnimationFrame(()=>scrollTo(0,y))}catch(e){}
+ addEventListener('scroll',()=>{try{sessionStorage.setItem('avora-cms-scroll',scrollY)}catch(e){}},{passive:true});
+ send({t:'ready'});
 }
+
+})();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
